@@ -1,0 +1,23 @@
+{%- if zerrenda and zerrenda.length %}
+<h2>{{ "Bideoak" if lang == "eu" else "Vídeos" }}</h2>
+<ul class="bideoak">
+  {%- for v in zerrenda %}
+  <li>
+    <button type="button" class="bideoa" data-src="{{ v.esteka | bideoUrl }}" aria-label="{{ ('Ikusi bideoa: ' if lang == 'eu' else 'Ver el vídeo: ') }}{{ v | t('izenburua', lang) }}">
+      <span class="jo">{{ ik("bideoa") }}</span>
+      <span class="izena">{{ v | t('izenburua', lang) }}</span>
+    </button>
+  </li>
+  {%- endfor %}
+</ul>
+<script>
+{
+  document.querySelectorAll(".bideoa").forEach((b) => b.addEventListener("click", () => {
+    const f = document.createElement("iframe");
+    f.src = b.dataset.src; f.title = b.querySelector(".izena").textContent;
+    f.allow = "autoplay; fullscreen; picture-in-picture"; f.allowFullscreen = true;
+    f.className = "bideo-markoa"; b.replaceWith(f);
+  }));
+}
+</script>
+{%- endif %}

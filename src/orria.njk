@@ -33,6 +33,7 @@ eleventyComputed:
         {% for d in o.dokumentuak %}{% if not d.soilik or d.soilik == lang %}<li><a href="{{ d.esteka | u }}" target="_blank" rel="noopener">{{ ik(d.ikonoa or "dokumentua") }}<span>{{ d | t('izena', lang) }}</span>{{ ik("kanpoa") }}</a></li>{% endif %}{% endfor %}
       </ul>
       {% endif %}
+      {% set zerrenda = o.bideoak %}{% include "bideoak.njk" %}
       {% if o.galeria and o.galeria.length %}
       <div class="galeria">{% for g in o.galeria %}<img src="{{ g | u }}" alt="" loading="lazy">{% endfor %}</div>
       {% endif %}

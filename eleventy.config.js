@@ -74,6 +74,16 @@ export default function (eleventyConfig) {
     return m ? m[1] : "";
   });
 
+  // Drive edo YouTube esteka bat txertatzeko URL bihurtu
+  eleventyConfig.addFilter("bideoUrl", (url) => {
+    const u = String(url || "");
+    const yt = u.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
+    if (yt) return `https://www.youtube-nocookie.com/embed/${yt[1]}?autoplay=1&rel=0`;
+    const dr = u.match(/drive\.google\.com\/(?:file\/d\/|open\?id=)([\w-]+)/);
+    if (dr) return `https://drive.google.com/file/d/${dr[1]}/preview`;
+    return u;
+  });
+
   return {
     dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },
     templateFormats: ["njk"],

@@ -80,6 +80,14 @@ content:
         options:
           media: irudiak
           multiple: { max: 24 }
+      - name: bideoak
+        label: Bideoak / Vídeos (Drive edo YouTube esteka / enlace de Drive o YouTube)
+        type: object
+        list: true
+        fields:
+          - { name: izenburua_eu, label: Izenburua (eu), type: string }
+          - { name: izenburua_es, label: Título (es), type: string }
+          - { name: esteka, label: Esteka / Enlace, type: string }
       - name: estekak
         label: Botoiak eta estekak / Botones y enlaces
         type: object
@@ -197,6 +205,14 @@ content:
         options:
           media: irudiak
           multiple: { max: 40 }
+      - name: bideoak
+        label: Bideoak / Vídeos (Drive edo YouTube esteka / enlace de Drive o YouTube)
+        type: object
+        list: true
+        fields:
+          - { name: izenburua_eu, label: Izenburua (eu), type: string }
+          - { name: izenburua_es, label: Título (es), type: string }
+          - { name: esteka, label: Esteka / Enlace, type: string }
       - name: dokumentuak
         label: Dokumentuak eta estekak / Documentos y enlaces
         type: object
