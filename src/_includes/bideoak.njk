@@ -10,14 +10,38 @@
   </li>
   {%- endfor %}
 </ul>
+<dialog class="erreproduzitzailea" id="erreproduzitzailea" aria-labelledby="erre-izena">
+  <div class="erre-kutxa">
+    <div class="erre-goia">
+      <h2 id="erre-izena"></h2>
+      <button type="button" class="erre-bot" data-ekintza="pantaila" aria-label="{{ "Pantaila osoa" if lang == "eu" else "Pantalla completa" }}" title="{{ "Pantaila osoa" if lang == "eu" else "Pantalla completa" }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      <button type="button" class="erre-bot" data-ekintza="itxi" aria-label="{{ "Itxi" if lang == "eu" else "Cerrar" }}" title="{{ "Itxi" if lang == "eu" else "Cerrar" }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="erre-pantaila"></div>
+  </div>
+</dialog>
 <script>
 {
+  const d = document.getElementById("erreproduzitzailea"), pant = d.querySelector(".erre-pantaila"), tit = d.querySelector("#erre-izena");
+  let azkena = null;
+  const itxi = () => { if (d.open) d.close(); };
+  d.addEventListener("close", () => { pant.replaceChildren(); document.documentElement.classList.remove("erre-irekita"); if (azkena) azkena.focus(); });
   document.querySelectorAll(".bideoa").forEach((b) => b.addEventListener("click", () => {
+    azkena = b;
     const f = document.createElement("iframe");
     f.src = b.dataset.src; f.title = b.querySelector(".izena").textContent;
     f.allow = "autoplay; fullscreen; picture-in-picture"; f.allowFullscreen = true;
-    f.className = "bideo-markoa"; b.replaceWith(f);
+    tit.textContent = f.title; pant.replaceChildren(f);
+    document.documentElement.classList.add("erre-irekita");
+    d.showModal();
   }));
+  d.querySelector('[data-ekintza="itxi"]').addEventListener("click", itxi);
+  d.querySelector('[data-ekintza="pantaila"]').addEventListener("click", () => {
+    const el = pant;
+    if (document.fullscreenElement) return document.exitFullscreen();
+    (el.requestFullscreen || el.webkitRequestFullscreen || (() => {})).call(el);
+  });
+  d.addEventListener("click", (e) => { if (e.target === d) itxi(); });
 }
 </script>
 {%- endif %}
