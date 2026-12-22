@@ -1,0 +1,28 @@
+---
+pagination:
+  data: edukia.atalaEdizioak
+  size: 1
+  alias: ed
+permalink: "{{ ed.a.url[ed.lang] }}"
+layout: oinarria.njk
+eleventyComputed:
+  lang: "{{ ed.lang }}"
+  title: "{{ ed.a | t('izenburua', ed.lang) }}"
+  altUrl: "{{ ed.a.url[edukia.besteHizk[ed.lang]] }}"
+  atala: "{{ ed.a.id }}"
+---
+{% from "ik.njk" import ik with context %}
+{%- set T = i18n[lang] -%}
+{%- set a = ed.a -%}
+{%- set ogia = [{ "izena": T.hasiera, "url": ('/' if lang == 'eu' else '/es/') }] -%}
+{%- set buruTit = a | t('izenburua', lang) -%}
+{%- set buruSarrera = a | t('laburpena', lang) -%}
+{%- set buruIkonoa = a.ikonoa -%}
+{% include "orri-burua.njk" %}
+<div class="zab band">
+  <ul class="txartelak koloreak">
+    {% for o in a.orriak %}
+    <li><a class="txartela" href="{{ o.url[lang] | u }}"><span class="ikono">{{ ik(o.ikonoa) }}</span><span><b>{{ o | t('izenburua', lang) }}</b><span>{{ o | t('laburpena', lang) }}</span></span></a></li>
+    {% endfor %}
+  </ul>
+</div>

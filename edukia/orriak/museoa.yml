@@ -1,0 +1,74 @@
+atala: proiektuak
+ordena: 5
+ikonoa: museoa
+slug_eu: ibaibeko-museoa
+slug_es: museo-de-ibaibe
+izenburua_eu: Ibaibeko museoa
+izenburua_es: Museo de Ibaibe
+laburpena_eu: Solasaldi artistikoak eta urtero pasilloetan sortzen dugun museoa.
+laburpena_es: Tertulias artísticas y el museo que creamos cada año en los pasillos.
+testua_eu: |
+  ## Solasaldi artistikoak
+
+  Solasaldi artistikoetan artista klasikoak lantzen dira, ikasleek gure historiako artista garrantzitsuenak ezagut ditzaten.
+
+  Bi helburu dituzte: lehenengoa, artista ezberdinen ikuspuntua, lanak eta bizitza ikastea; bigarrena, alderdi artistikoa garatzea eta lan artistiko bat aurrera eramatea.
+
+  ## Museoa
+
+  Normalean, urtero Ibaibeko museoa sortzen da ikastetxean, eta pasilloetan lan ezberdinak egoten dira ikusgai. Hiruhileko bakoitzean ibaibetarrok lan ezberdinak aldarrikatuko ditugu.
+
+  Covid-19a zela eta, bi urtez museo birtualak eraiki ziren.
+
+  ## Ibaibeko museoan landutako artistak
+
+  - [Dar Al Naim Mubarak](https://docs.google.com/presentation/d/1XUVieawnfpTZImwE0g9FSz_FfK8UVy8q/edit)
+  - [Frida Kahlo](https://docs.google.com/presentation/d/1XUVieawnfpTZImwE0g9FSz_FfK8UVy8q/edit)
+  - [Remedios Varo](https://docs.google.com/presentation/d/1YZ-lUp_JLRZf9ihIJhgDQmn7Fje7CJLj/edit)
+  - [Pierre-Auguste Renoir](https://drive.google.com/file/d/1FprOf4IwvVE86JIcnPOqIyMtY-ljQFg2/view)
+  - [Eduardo Urkulo](https://docs.google.com/presentation/d/1qKWh2jhtkbhMU7M-6IlpwcTiAP4KSu9z/edit)
+  - [Vincent van Gogh](https://docs.google.com/presentation/d/1gNjE1k_MVLlqEBJImiR4dg8PlkqmUOZu/edit)
+  - [Ignacio Zuloaga](https://docs.google.com/presentation/d/1C4SSYfMVIKuWq2DBCbbtexrzOP50BZno/edit)
+  - [José Luis Zumeta](https://docs.google.com/presentation/d/12HjzuFhftUF0xogXNbG-KVM7IWkxnmfm/edit)
+  - Leonardo da Vinci, Mary Cassatt, Mentxu Gal, Pablo Picasso, Berthe Morisot, Eduardo Chillida, Kandinsky, Tamara de Lempicka, Amaia Lejarreta, Alexander Calder
+testua_es: |
+  ## Tertulias artísticas
+
+  En las tertulias artísticas se trabajan artistas clásicos para que el alumnado conozca a los artistas más importantes de nuestra historia.
+
+  Sus objetivos son dos: el primero, aprender el punto de vista, las obras y la vida de diferentes artistas; el segundo, desarrollar la parte artística y llevar a cabo un trabajo artístico.
+
+  ## Museo
+
+  Normalmente, cada año se crea en el colegio el Museo de Ibaibe, en el que se exponen diferentes obras en los pasillos. Cada trimestre el alumnado presentará diferentes obras.
+
+  Debido a la Covid-19, durante dos años se crearon museos virtuales.
+
+  ## Artistas trabajados en Ibaibe
+
+  - [Dar Al Naim Mubarak](https://docs.google.com/presentation/d/1XUVieawnfpTZImwE0g9FSz_FfK8UVy8q/edit)
+  - [Frida Kahlo](https://docs.google.com/presentation/d/1XUVieawnfpTZImwE0g9FSz_FfK8UVy8q/edit)
+  - [Remedios Varo](https://docs.google.com/presentation/d/1YZ-lUp_JLRZf9ihIJhgDQmn7Fje7CJLj/edit)
+  - [Pierre-Auguste Renoir](https://drive.google.com/file/d/1FprOf4IwvVE86JIcnPOqIyMtY-ljQFg2/view)
+  - [Eduardo Urkulo](https://docs.google.com/presentation/d/1qKWh2jhtkbhMU7M-6IlpwcTiAP4KSu9z/edit)
+  - [Vincent van Gogh](https://docs.google.com/presentation/d/1gNjE1k_MVLlqEBJImiR4dg8PlkqmUOZu/edit)
+  - [Ignacio Zuloaga](https://docs.google.com/presentation/d/1C4SSYfMVIKuWq2DBCbbtexrzOP50BZno/edit)
+  - [José Luis Zumeta](https://docs.google.com/presentation/d/12HjzuFhftUF0xogXNbG-KVM7IWkxnmfm/edit)
+  - Leonardo da Vinci, Mary Cassatt, Mentxu Gal, Pablo Picasso, Berthe Morisot, Eduardo Chillida, Kandinsky, Tamara de Lempicka, Amaia Lejarreta, Alexander Calder
+dokumentuak:
+  - izena_eu: Ibaibeko museoa 2025-2026 (bideoa)
+    izena_es: Museo de Ibaibe 2025-2026 (vídeo)
+    esteka: https://www.youtube.com/watch?v=HHjDR1t0xZc
+    ikonoa: bideoa
+  - izena_eu: Museo birtuala
+    izena_es: Museo virtual
+    esteka: https://sites.google.com/ibaibe.eus/ibaibeherriikastetxea/orri-nagusia
+    ikonoa: museoa
+  - izena_eu: Museo birtuala 2021-2022
+    izena_es: Museo virtual 2021-2022
+    esteka: https://sites.google.com/ibaibe.eus/ibaibemuseoa21-22/orri-nagusia
+    ikonoa: museoa
+  - izena_eu: Museo birtuala 2020-2021
+    izena_es: Museo virtual 2020-2021
+    esteka: https://sites.google.com/ibaibe.eus/ibaibekoartemuseoa/orri-nagusia
+    ikonoa: museoa

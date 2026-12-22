@@ -1,0 +1,59 @@
+---
+pagination:
+  data: edukia.orriEdizioak
+  size: 1
+  alias: ed
+permalink: "{{ ed.o.url[ed.lang] }}"
+layout: oinarria.njk
+eleventyComputed:
+  lang: "{{ ed.lang }}"
+  title: "{{ ed.o | t('izenburua', ed.lang) }}"
+  altUrl: "{{ ed.o.url[edukia.besteHizk[ed.lang]] }}"
+  atala: "{{ ed.o.atala }}"
+  deskribapena: "{{ ed.o | t('laburpena', ed.lang) }}"
+---
+{% from "ik.njk" import ik with context %}
+{%- set T = i18n[lang] -%}
+{%- set o = ed.o -%}
+{%- set A = edukia.atalaById[o.atala] -%}
+{%- set ogia = [{ "izena": T.hasiera, "url": ('/' if lang == 'eu' else '/es/') }, { "izena": A | t('izenburua', lang), "url": A.url[lang] }] -%}
+{%- if o.guraso %}{% set _x = ogia.push({ "izena": o.guraso | t('izenburua', lang), "url": o.guraso.url[lang] }) %}{% endif -%}
+{%- set buruTit = o | t('izenburua', lang) -%}
+{%- set buruSarrera = o | t('laburpena', lang) -%}
+{%- set buruIkonoa = o.ikonoa -%}
+{% include "orri-burua.njk" %}
+<div class="zab band">
+  <div class="orria">
+    <article class="testua">
+      {% if o.irudia %}<img src="{{ o.irudia | u }}" alt="" style="width:100%;border-radius:18px;margin:0 0 1.4em">{% endif %}
+      {{ (o | t('testua', lang)) | md | safe }}
+      {% if o.dokumentuak and o.dokumentuak.length %}
+      <h2>{{ T.dokumentuak }}</h2>
+      <ul class="dokak">
+        {% for d in o.dokumentuak %}{% if not d.soilik or d.soilik == lang %}<li><a href="{{ d.esteka | u }}" target="_blank" rel="noopener">{{ ik(d.ikonoa or "dokumentua") }}<span>{{ d | t('izena', lang) }}</span>{{ ik("kanpoa") }}</a></li>{% endif %}{% endfor %}
+      </ul>
+      {% endif %}
+      {% if o.galeria and o.galeria.length %}
+      <div class="galeria">{% for g in o.galeria %}<img src="{{ g | u }}" alt="" loading="lazy">{% endfor %}</div>
+      {% endif %}
+      {% if o.semeak.length %}
+      <div class="semeak">
+        <h2>{{ T.atalHonetan }}</h2>
+        <ul class="txartelak koloreak">
+          {% for s in o.semeak %}<li><a class="txartela" href="{{ s.url[lang] | u }}"><span class="ikono">{{ ik(s.ikonoa) }}</span><span><b>{{ s | t('izenburua', lang) }}</b><span>{{ s | t('laburpena', lang) }}</span></span></a></li>{% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+    </article>
+    <aside class="alboa">
+      <nav class="kutxa" aria-label="{{ A | t('izenburua', lang) }}">
+        <h2>{{ A | t('izenburua', lang) }}</h2>
+        <ul>
+          {% for x in A.orriak %}
+          <li><a href="{{ x.url[lang] | u }}"{% if x.id == o.id or x.id == o.gurasoa %} aria-current="page"{% endif %}>{{ ik(x.ikonoa) }}{{ x | t('izenburua', lang) }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </aside>
+  </div>
+</div>

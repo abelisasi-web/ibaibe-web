@@ -1,0 +1,14 @@
+---
+permalink: /404.html
+layout: oinarria.njk
+lang: eu
+altUrl: /es/
+title: "404"
+---
+{% from "ik.njk" import ik with context %}
+<div class="zab band" style="min-height:50vh">
+  <h1>{{ i18n.eu.orriaEzDa }}</h1>
+  <p>{{ i18n.eu.orriaEzDaTestua }}</p>
+  <p lang="es" style="color:var(--mute)">{{ i18n.es.orriaEzDa }} {{ i18n.es.orriaEzDaTestua }}</p>
+  <p style="display:flex;gap:12px;flex-wrap:wrap"><a class="botoia" href="/">Hasiera</a> <a class="botoia lerroa" href="/es/">Inicio</a></p>
+</div>

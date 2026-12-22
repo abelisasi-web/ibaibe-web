@@ -1,0 +1,45 @@
+---
+pagination:
+  data: edukia.berriEdizioak
+  size: 1
+  alias: ed
+permalink: "{{ ed.b.url[ed.lang] }}"
+layout: oinarria.njk
+eleventyComputed:
+  lang: "{{ ed.lang }}"
+  title: "{{ ed.b | t('izenburua', ed.lang) }}"
+  altUrl: "{{ ed.b.url[edukia.besteHizk[ed.lang]] }}"
+  atala: berriak
+  deskribapena: "{{ ed.b | t('laburpena', ed.lang) }}"
+---
+{% from "ik.njk" import ik with context %}
+{%- set T = i18n[lang] -%}
+{%- set b = ed.b -%}
+{%- set zerrendaUrl = ('/berriak/' if lang == 'eu' else '/es/novedades/') -%}
+{%- set ogia = [{ "izena": T.hasiera, "url": ('/' if lang == 'eu' else '/es/') }, { "izena": T.berriak, "url": zerrendaUrl }] -%}
+{%- set buruTit = b | t('izenburua', lang) -%}
+{%- set buruSarrera = (b.data | data(lang, b.data_motza)) if b.data else "" -%}
+{%- set buruIkonoa = b.ikonoa or "iragarkia" -%}
+{% include "orri-burua.njk" %}
+<div class="zab band">
+  <div class="orria">
+    <article class="testua">
+      {% if b.irudia %}<img src="{{ b.irudia | u }}" alt="" style="width:100%;border-radius:18px;margin:0 0 1.4em">{% endif %}
+      {% set laburra = b | t('laburpena', lang) %}{% if laburra %}<p style="font-size:20px;font-weight:700">{{ laburra }}</p>{% endif %}
+      {{ (b | t('testua', lang)) | md | safe }}
+      {% if b.estekak and b.estekak.length %}
+      <ul class="dokak">
+        {% for d in b.estekak %}<li><a href="{{ (d | t('esteka', lang)) | u }}" target="_blank" rel="noopener">{{ ik(d.ikonoa or "kanpoa") }}<span>{{ d | t('testua', lang) }}</span>{{ ik("gezia") }}</a></li>{% endfor %}
+      </ul>
+      {% endif %}
+      {% if b.galeria and b.galeria.length %}<div class="galeria">{% for g in b.galeria %}<img src="{{ g | u }}" alt="" loading="lazy">{% endfor %}</div>{% endif %}
+      <p><a class="botoia lerroa" href="{{ zerrendaUrl | u }}">← {{ T.berriGuztiak }}</a></p>
+    </article>
+    <aside class="alboa">
+      <nav class="kutxa" aria-label="{{ T.azkenBerriak }}">
+        <h2>{{ T.azkenBerriak }}</h2>
+        <ul>{% for x in edukia.berriakDataz | limit(6) %}<li><a href="{{ x.url[lang] | u }}"{% if x.id == b.id %} aria-current="page"{% endif %}>{{ ik(x.ikonoa or "iragarkia") }}{{ x | t('izenburua', lang) }}</a></li>{% endfor %}</ul>
+      </nav>
+    </aside>
+  </div>
+</div>

@@ -1,0 +1,21 @@
+data: 2026-12-01
+data_motza: true
+ikonoa: eskola
+izenburua_eu: Ate irekiak
+izenburua_es: Puertas abiertas
+laburpena_eu: Etor zaitez eta ezagutu gure eskola, gure proiektuak eta gure metodologia.
+laburpena_es: Ven y conoce nuestra escuela, nuestros proyectos y nuestra metodología.
+testua_eu: |
+  Eman izena ate irekien jardunaldian parte hartzeko. Horretarako, bete formularioa beheko estekan.
+
+  Etor zaitez eta ezagutu gure eskola, gure proiektuak eta gure metodologia.
+testua_es: |
+  Apúntate a la jornada de puertas abiertas. Para ello, rellena el formulario del enlace de abajo.
+
+  Ven y conoce nuestra escuela, nuestros proyectos y nuestra metodología.
+estekak:
+  - testua_eu: Izena emateko formularioa
+    testua_es: Formulario de inscripción
+    esteka_eu: https://docs.google.com/forms/d/e/1FAIpQLSdBylOmDfXWlbLeavG8SNWLgdK3IiHYGxMR5JsuiEx1-c9QEQ/viewform
+    esteka_es: https://docs.google.com/forms/d/e/1FAIpQLSdBylOmDfXWlbLeavG8SNWLgdK3IiHYGxMR5JsuiEx1-c9QEQ/viewform
+    ikonoa: matrikula

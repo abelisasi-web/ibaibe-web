@@ -1,0 +1,60 @@
+atala: gure-eskola
+ordena: 3
+ikonoa: margot
+slug_eu: margot
+slug_es: margot
+izenburua_eu: Margot
+izenburua_es: Margot
+laburpena_eu: Ibaibeko maitagarria. Ikustezina da, baina euskaraz hitz egiten duzuenean agertzen da.
+laburpena_es: El hada de Ibaibe. Es invisible, pero aparece cuando habláis en euskera.
+testua_eu: |
+  ## Nor naiz?
+
+  > Kaixo lagunak!
+  >
+  > Badakizue nor naizen? Bai!… Margot naiz, Ibaibeko maitagarria.
+  >
+  > Ikustezina naiz, baina euskaraz hitz egiten duzuenean zoriontsu jartzen naiz eta nire agerraldiak egiten ditut, zuek ni ikus nazazuen. Gainera, opariak ere eramaten ditut.
+  >
+  > Badakizue zer? Patioan zaudetenean, zuek nahiz eta ez ikusi, ni beti nago zuei entzuten eta ikusten. Beraz, badakizue…
+  >
+  > **Rin, rin, rin, euskaraz hitz egin!**
+  >
+  > Agur lagunak eta… adi egon! Gaurtik gutxira… zuekin egongo naiz!
+  >
+  > Ikusi arte!
+  > **Margot**
+
+  ## Margoten abestia
+
+  Margotek bere abestia du. Ikusi bideoa edo entzun abestia beheko esteketan.
+testua_es: |
+  ## ¿Quién soy?
+
+  > ¡Kaixo lagunak!
+  >
+  > ¿Sabéis quién soy? ¡Sí!… Soy Margot, el hada de Ibaibe.
+  >
+  > Soy invisible, pero cuando habláis en euskera me pongo muy feliz y hago mis apariciones para que podáis verme. Además, también llevo regalos.
+  >
+  > ¿Sabéis qué? Cuando estáis en el patio, aunque no me veáis, yo siempre estoy escuchándoos y viéndoos, así que ya sabéis…
+  >
+  > **Rin, rin, rin, euskaraz hitz egin!**
+  >
+  > ¡Agur lagunak y… estad atentos! ¡Dentro de poco… estaré con vosotros!
+  >
+  > ¡Ikusi arte!
+  > **Margot**
+
+  ## La canción de Margot
+
+  Margot tiene su propia canción. Mira el vídeo o escucha la canción en los enlaces de abajo.
+dokumentuak:
+  - izena_eu: Margoten abestia (bideoa)
+    izena_es: La canción de Margot (vídeo)
+    esteka: https://www.youtube.com/watch?v=B94Ekd9TjIs
+    ikonoa: bideoa
+  - izena_eu: Abestia entzun
+    izena_es: Escuchar la canción
+    esteka: https://drive.google.com/file/d/1VFVEvBiGkK-vvLh1hW0I6qU9leTuHAx-/view
+    ikonoa: bideoa

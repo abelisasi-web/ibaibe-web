@@ -1,0 +1,12 @@
+{%- set koloreak = ["var(--gorria)", "var(--urdina)", "#e07f0c", "var(--arrosa)", "var(--morea)", "#4f8a24"] -%}
+<a class="berria" href="{{ b.url[lang] | u }}">
+  <div class="irudia" style="background:{{ koloreak[(loop.index0 if loop else 0) % 6] }}">
+    {% if b.irudia %}<img src="{{ b.irudia | u }}" alt="" loading="lazy">{% else %}{{ ik(b.ikonoa or "iragarkia") }}{% endif %}
+  </div>
+  <div class="gorputza">
+    {% if b.finkatua %}<span class="finko">{{ "Garrantzitsua" if lang == "eu" else "Importante" }}</span>{% endif %}
+    {% if b.data %}<time datetime="{{ b.data | isoData }}">{{ b.data | data(lang, b.data_motza) }}</time>{% endif %}
+    <h3>{{ b | t('izenburua', lang) }}</h3>
+    <p>{{ b | t('laburpena', lang) }}</p>
+  </div>
+</a>

@@ -1,0 +1,84 @@
+---
+pagination:
+  data: edukia.langs
+  size: 1
+  alias: lang
+permalink: "{{ '/' if lang == 'eu' else '/es/' }}"
+layout: oinarria.njk
+eleventyComputed:
+  altUrl: "{{ '/es/' if lang == 'eu' else '/' }}"
+  atala: hasiera
+---
+{% from "ik.njk" import ik with context %}
+{%- set T = i18n[lang] -%}
+{%- set G = edukia.gunea -%}
+{%- set A = G.azala -%}
+<section class="azala">
+  <div class="zab">
+    <div>
+      {% if A.etiketak %}<ul class="etiketak">{% for e in A.etiketak %}<li>{{ e | t('testua', lang) }}</li>{% endfor %}</ul>{% endif %}
+      <h1>{{ A | t('izenburua', lang) }}</h1>
+      <p class="sarrera">{{ A | t('sarrera', lang) }}</p>
+      <div class="botoiak">
+        {% for b in A.botoiak %}
+        <a class="botoia{% if not loop.first %} argia{% endif %}" href="{{ (b | t('esteka', lang)) | u }}"{% if (b | t('esteka', lang)).startsWith('http') %} target="_blank" rel="noopener"{% endif %}>{{ b | t('testua', lang) }} {{ ik("gezia") }}</a>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="azal-irudia">
+      {% if A.irudia %}<img src="{{ A.irudia | u }}" alt="{{ A | t('irudi_testua', lang) }}">{% else %}{% include "azala-irudia.njk" %}{% endif %}
+    </div>
+  </div>
+</section>
+
+<div class="zab">
+  <nav class="laster" aria-label="{{ T.lasterbideak }}">
+    {% for l in G.lasterbideak %}
+    <a class="k-{{ l.kolorea or 'gorria' }}" href="{{ (l | t('esteka', lang)) | u }}">{{ ik(l.ikonoa) }}<span>{{ l | t('izenburua', lang) }}</span><small>{{ l | t('azalpena', lang) }}</small></a>
+    {% endfor %}
+  </nav>
+</div>
+
+<section class="band" aria-labelledby="berriak-tit">
+  <div class="zab">
+    <div class="atal-buru">
+      <h2 id="berriak-tit">{{ T.azkenBerriak }}</h2>
+      <a href="{{ ('/berriak/' if lang == 'eu' else '/es/novedades/') | u }}">{{ T.berriGuztiak }} {{ ik("gezia") }}</a>
+    </div>
+    {% set zerrenda = edukia.berriak | limit(G.hasierakoBerriak or 5) %}
+    {% if zerrenda.length %}
+    <div class="berriak lehena">
+      {% for b in zerrenda %}{% include "berri-txartela.njk" %}{% endfor %}
+    </div>
+    {% else %}<p class="hutsik">{{ T.ezBerririk }}</p>{% endif %}
+  </div>
+</section>
+
+<section class="datuak band" aria-labelledby="datuak-tit">
+  <div class="zab">
+    <div>
+      <h2 id="datuak-tit">{{ G.aurkezpena | t('izenburua', lang) }}</h2>
+      <p>{{ G.aurkezpena | t('testua', lang) }}</p>
+      <a class="botoia argia" href="{{ ('/gure-eskola/' if lang == 'eu' else '/es/nuestra-escuela/') | u }}">{{ T.gureEskola }} {{ ik("gezia") }}</a>
+    </div>
+    <ul>
+      {% for d in G.datuak %}<li><b>{{ d.zenbakia }}</b><span>{{ d | t('testua', lang) }}</span></li>{% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% set a = edukia.atalaById.proiektuak %}
+<section class="band krema" aria-labelledby="proiektuak-tit">
+  <div class="zab">
+    <div class="atal-buru">
+      <h2 id="proiektuak-tit">{{ a | t('izenburua', lang) }}</h2>
+      <a href="{{ a.url[lang] | u }}">{{ T.proiektuGuztiak }} {{ ik("gezia") }}</a>
+    </div>
+    <ul class="txartelak koloreak">
+      {% for o in a.orriak %}
+      <li><a class="txartela" href="{{ o.url[lang] | u }}"><span class="ikono">{{ ik(o.ikonoa) }}</span><span><b>{{ o | t('izenburua', lang) }}</b><span>{{ o | t('laburpena', lang) }}</span></span></a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+

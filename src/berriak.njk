@@ -1,0 +1,26 @@
+---
+pagination:
+  data: edukia.langs
+  size: 1
+  alias: lang
+permalink: "{{ '/berriak/' if lang == 'eu' else '/es/novedades/' }}"
+layout: oinarria.njk
+eleventyComputed:
+  altUrl: "{{ '/es/novedades/' if lang == 'eu' else '/berriak/' }}"
+  title: "{{ i18n[lang].berriak }}"
+  atala: berriak
+---
+{% from "ik.njk" import ik with context %}
+{%- set T = i18n[lang] -%}
+{%- set ogia = [{ "izena": T.hasiera, "url": ('/' if lang == 'eu' else '/es/') }] -%}
+{%- set buruTit = T.berriak -%}
+{%- set buruSarrera = edukia.gunea | t('berriak_sarrera', lang) -%}
+{%- set buruIkonoa = "iragarkia" -%}
+{% include "orri-burua.njk" %}
+<div class="zab band">
+  {% if edukia.berriakDataz.length %}
+  <div class="berriak">
+    {% for b in edukia.berriakDataz %}{% include "berri-txartela.njk" %}{% endfor %}
+  </div>
+  {% else %}<p class="hutsik">{{ T.ezBerririk }}</p>{% endif %}
+</div>

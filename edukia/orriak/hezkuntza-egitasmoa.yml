@@ -1,0 +1,45 @@
+atala: gure-eskola
+ordena: 2
+ikonoa: txapela
+slug_eu: hezkuntza-egitasmoa
+slug_es: proyecto-educativo
+izenburua_eu: Hezkuntza egitasmoa
+izenburua_es: Proyecto educativo
+laburpena_eu: Hezkuntza eskaintza, helburuak eta ikastetxeko dokumentu ofizialak.
+laburpena_es: Oferta educativa, objetivos y documentos oficiales del centro.
+testua_eu: |
+  ## Hezkuntza eskaintza
+
+  | Etapa | Adina | Eredua |
+  |---|---|---|
+  | Haur Hezkuntza | 2-5 urte | D eredua |
+  | Lehen Hezkuntza (1. mailatik 6. mailara) | 6-12 urte | D eredua |
+
+  Gure eskola euskalduna da, publikoa eta akonfesionala, eta Ikas Komunitatea. Gure funtzionamendua eta helburuak beheko atalean daude azalduta.
+testua_es: |
+  ## Oferta educativa
+
+  | Etapa | Edad | Modelo |
+  |---|---|---|
+  | Educación Infantil | 2-5 años | Modelo D |
+  | Educación Primaria (de 1º a 6º) | 6-12 años | Modelo D |
+
+  Somos una escuela vasca, pública y aconfesional, y una Comunidad de Aprendizaje. Nuestro funcionamiento y objetivos se explican en el apartado de abajo.
+dokumentuak:
+  - izena_eu: Ikastetxearen Urteko Plana (IUP)
+    izena_es: Plan Anual de Centro (PAC)
+    esteka: https://drive.google.com/file/d/1O0AfKkE-8nBFuzfAwQWBAjb6XlsspkJs/view
+  - izena_eu: Antolakuntza eta Jarduera Araudia (AJA)
+    izena_es: Reglamento de Organización y Funcionamiento (ROF)
+    esteka: https://drive.google.com/file/d/1ZVZgFNOt-e_UXtdMhFeYlSdSx1wuH_M8/view
+    soilik: eu
+  - izena_eu: Antolakuntza eta Jarduera Araudia (AJA)
+    izena_es: Reglamento de Organización y Funcionamiento (ROF)
+    esteka: https://drive.google.com/file/d/1sg2VHR719k_IRx2csTGNl3z16x9sq1PR/view
+    soilik: es
+  - izena_eu: Hizkuntza proiektua
+    izena_es: Proyecto lingüístico (Hizkuntza proiektua)
+    esteka: https://drive.google.com/file/d/198hl_hAHwQ4v0yXujZpBHEIZyrx21d6f/view
+  - izena_eu: Ikastetxeko Plan Digitala (IPD)
+    izena_es: Plan Digital del Centro (PDC)
+    esteka: https://drive.google.com/file/d/1QyiXJ7e5oevbGTZkD7wPWOJDO9Q25NGn/view

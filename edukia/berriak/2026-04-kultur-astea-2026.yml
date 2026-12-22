@@ -1,0 +1,17 @@
+data: 2026-04-01
+data_motza: true
+ikonoa: museoa
+izenburua_eu: Kultur Astea 2026
+izenburua_es: Semana Cultural 2026
+laburpena_eu: 2026ko Kultur Astearen egitaraua.
+laburpena_es: El programa de la Semana Cultural 2026.
+testua_eu: |
+  Ikusi 2026ko Kultur Astearen egitaraua beheko estekan.
+testua_es: |
+  Consulta el programa de la Semana Cultural 2026 en el enlace de abajo.
+estekak:
+  - testua_eu: Kultur Astea 2026
+    testua_es: Semana Cultural 2026
+    esteka_eu: https://drive.google.com/file/d/1yPQfXNXlUudxEh2Hzx3voHVF58-p6adz/view
+    esteka_es: https://drive.google.com/file/d/1yPQfXNXlUudxEh2Hzx3voHVF58-p6adz/view
+    ikonoa: dokumentua

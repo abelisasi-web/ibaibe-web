@@ -1,0 +1,21 @@
+data: 2026-10-31
+data_motza: true
+ikonoa: margot
+izenburua_eu: Gau Beltza 2026
+izenburua_es: Gau Beltza 2026
+laburpena_eu: Urtero bezala, Gau Beltza ospatu dugu Ibaiben. “Xanduli Manduli kirrikiki, eman gaztainak guri!”
+laburpena_es: Como todos los años, hemos celebrado la Gau Beltza en Ibaibe. “Xanduli Manduli kirrikiki, eman gaztainak guri!”
+testua_eu: |
+  Urtero bezala, Gau Beltza ospatu dugu Ibaiben. *“Xanduli Manduli kirrikiki, eman gaztainak guri!”*
+
+  Argazkiak eta bideoak ikusteko, egin klik beheko estekan.
+testua_es: |
+  Como todos los años, hemos celebrado la Gau Beltza en Ibaibe. *“Xanduli Manduli kirrikiki, eman gaztainak guri!”*
+
+  Para ver las fotos y los vídeos, pulsa el enlace de abajo.
+estekak:
+  - testua_eu: Argazkiak eta bideoak
+    testua_es: Fotos y vídeos
+    esteka_eu: https://sites.google.com/ibaibe.eus/ibaibe-eus/mediateka/mediateka-2026-2027/gau-beltza-2026
+    esteka_es: https://sites.google.com/ibaibe.eus/ibaibeeus/mediateka/mediateka-2026-27/gau-beltza-2026
+    ikonoa: argazkia

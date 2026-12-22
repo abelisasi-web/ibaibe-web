@@ -1,0 +1,38 @@
+---
+pagination:
+  data: edukia.langs
+  size: 1
+  alias: lang
+permalink: "{{ '/harremanetarako/' if lang == 'eu' else '/es/contacto/' }}"
+layout: oinarria.njk
+eleventyComputed:
+  altUrl: "{{ '/es/contacto/' if lang == 'eu' else '/harremanetarako/' }}"
+  title: "{{ i18n[lang].harremanak }}"
+  atala: harremanak
+---
+{% from "ik.njk" import ik with context %}
+{%- set T = i18n[lang] -%}
+{%- set G = edukia.gunea -%}
+{%- set ogia = [{ "izena": T.hasiera, "url": ('/' if lang == 'eu' else '/es/') }] -%}
+{%- set buruTit = T.harremanak -%}
+{%- set buruSarrera = G | t('harreman_sarrera', lang) -%}
+{%- set buruIkonoa = "mapa" -%}
+{% include "orri-burua.njk" %}
+<div class="zab band">
+  <div class="harreman-sareta">
+    <div class="kutxa"><span class="ikono">{{ ik("mapa") }}</span><b>{{ T.helbidea }}</b><p>{{ G.helbidea }}</p><p><a href="{{ G.mapa }}" target="_blank" rel="noopener">{{ T.mapanIkusi }} {{ ik("kanpoa") }}</a></p></div>
+    <div class="kutxa"><span class="ikono" style="background:var(--urdina)">{{ ik("telefonoa") }}</span><b>{{ T.telefonoa }}</b><p><a href="tel:{{ G.telefonoa | replace(' ', '') }}">{{ G.telefonoa }}</a></p><p>{{ G | t('ordutegia', lang) }}</p></div>
+    <div class="kutxa"><span class="ikono" style="background:var(--arrosa)">{{ ik("instagram") }}</span><b>{{ T.saresozialak }}</b>
+      {% if G.instagram %}<p><a href="{{ G.instagram }}" target="_blank" rel="noopener">Instagram</a></p>{% endif %}
+      {% if G.facebook %}<p><a href="{{ G.facebook }}" target="_blank" rel="noopener">Facebook</a></p>{% endif %}
+    </div>
+  </div>
+  <div class="orria" style="margin-top:40px">
+    <section class="testua">
+      <h2>{{ T.posta }}</h2>
+      <ul class="postak">
+        {% for p in G.postak %}<li><span>{{ p | t('izena', lang) }}</span><a href="mailto:{{ p.helbidea }}">{{ p.helbidea }}</a></li>{% endfor %}
+      </ul>
+    </section>
+  </div>
+</div>

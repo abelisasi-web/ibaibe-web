@@ -1,0 +1,21 @@
+data: 2026-09-01
+data_motza: true
+ikonoa: egutegia
+izenburua_eu: Eskola-egutegia 2026-2027
+izenburua_es: Calendario escolar 2026-2027
+laburpena_eu: Ikasturteko jaiegunak, oporrak eta ikaslerik gabeko egunak.
+laburpena_es: Festivos, vacaciones y días sin alumnado del curso.
+testua_eu: |
+  Hemen duzue 2026-2027 ikasturteko egutegia: jaiegunak, oporrak, ikaslerik gabeko egunak eta ordutegi trinkoko egunak.
+
+  Mailaz mailako ordutegiak [Ordutegiak eta egutegia](/familiak/ordutegiak-eta-egutegia/) orrian daude.
+testua_es: |
+  Aquí tenéis el calendario del curso 2026-2027: festivos, vacaciones, días sin alumnado y días de jornada reducida.
+
+  Los horarios de cada curso están en la página de [Horarios y calendario](/es/familias/horarios-y-calendario/).
+estekak:
+  - testua_eu: Egutegia ikusi (PDF)
+    testua_es: Ver el calendario (PDF)
+    esteka_eu: https://drive.google.com/file/d/17qdGHoMQxw16nK_7XZJ9uW7wx38HuvFQ/view
+    esteka_es: https://drive.google.com/file/d/17qdGHoMQxw16nK_7XZJ9uW7wx38HuvFQ/view
+    ikonoa: egutegia

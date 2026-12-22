@@ -1,0 +1,36 @@
+atala: proiektuak
+ordena: 7
+ikonoa: aldizkaria
+slug_eu: ibaiberriak
+slug_es: ibaiberriak
+izenburua_eu: Ibaiberriak · Eskolako aldizkaria
+izenburua_es: Ibaiberriak · Revista escolar
+laburpena_eu: Urtero, mailaz maila, ekintza esanguratsuen berri ematen duen aldizkaria.
+laburpena_es: La revista anual en la que cada nivel cuenta una actividad significativa.
+testua_eu: |
+  Urtero Ibaiben aldizkari bat prestatzen da, eta bertan mailaz maila ekintza esanguratsu baten berri ematen da. Irakurri eta gozatu!
+testua_es: |
+  Cada año se prepara en Ibaibe una revista en la que cada nivel cuenta una actividad significativa. ¡Lee y disfruta!
+dokumentuak:
+  - izena_eu: Ibaiberriak 43 (2026ko otsaila)
+    izena_es: Ibaiberriak 43 (febrero de 2026)
+    esteka: https://drive.google.com/file/d/1ESI9Aj_lzZ6zRGUkvp1UrrK33D3rVYGS/view
+    ikonoa: aldizkaria
+    soilik: eu
+  - izena_eu: Ibaiberriak 43 (2026ko otsaila)
+    izena_es: Ibaiberriak 43 (febrero de 2026)
+    esteka: https://drive.google.com/file/d/1uHmhgH6-ZDAs8-ARU5KupAGwo5g68_nJ/view
+    ikonoa: aldizkaria
+    soilik: es
+  - izena_eu: Ibaiberriak 41 (2025eko martxoa)
+    izena_es: Ibaiberriak 41 (marzo de 2025)
+    esteka: https://drive.google.com/file/d/1P7zBO-zkMbZ12tFVdkTC_cy4HQ1KE8EE/view
+    ikonoa: aldizkaria
+  - izena_eu: Ibaiberriak 36
+    izena_es: Ibaiberriak 36
+    esteka: https://drive.google.com/file/d/1izliTIWtgH4wmi19IRp6bzMMrkIFXTOT/view
+    ikonoa: aldizkaria
+  - izena_eu: Ibaiberriak 35
+    izena_es: Ibaiberriak 35
+    esteka: https://drive.google.com/file/d/1CTDGjYVwPEytGgkSeyD7tqjj9iIEKWUX/view
+    ikonoa: aldizkaria

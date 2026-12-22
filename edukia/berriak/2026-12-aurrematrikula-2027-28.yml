@@ -1,0 +1,22 @@
+data: 2026-12-01
+data_motza: true
+finkatua: true
+ikonoa: matrikula
+izenburua_eu: Aurrematrikula 2027-28
+izenburua_es: Prematrícula 2027-28
+laburpena_eu: Zabalik dago 2027-28 ikasturterako aurrematrikula. Eman izena eta etorri gu ezagutzera.
+laburpena_es: Está abierta la prematrícula para el curso 2027-28. Apúntate y ven a conocernos.
+testua_eu: |
+  Eman izena 2027-28 ikasturterako aurrematrikulan: **[labur.eus/IBAIBE2027](https://labur.eus/IBAIBE2027)**.
+
+  Eusko Jaurlaritzaren onarpen-prozesuak oraindik ez du data ofizialik. Informazio guztia [Matrikulazioa](/familiak/matrikulazioa/) orrian duzu.
+testua_es: |
+  Apúntate a la prematrícula del curso 2027-28: **[labur.eus/IBAIBE2027](https://labur.eus/IBAIBE2027)**.
+
+  El proceso de admisión del Gobierno Vasco todavía no tiene fechas oficiales. Tienes toda la información en la página de [Matriculación](/es/familias/matriculacion/).
+estekak:
+  - testua_eu: Eman izena
+    testua_es: Apúntate
+    esteka_eu: https://labur.eus/IBAIBE2027
+    esteka_es: https://labur.eus/IBAIBE2027
+    ikonoa: matrikula

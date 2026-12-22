@@ -1,0 +1,33 @@
+atala: proiektuak
+ordena: 3
+ikonoa: steam
+slug_eu: steam
+slug_es: steam
+izenburua_eu: STEAM
+izenburua_es: STEAM
+laburpena_eu: Robotika 5. eta 6. mailan, Maqueen robotak eta micro:bit plakak programatuz.
+laburpena_es: Robótica en 5º y 6º, programando robots Maqueen y placas micro:bit.
+testua_eu: |
+  Ibaibe Herri Ikastetxea proiektuka lan egiten duen ikas-komunitatea da. Hezkuntza-helburuetako bat da eskolan egiten diren zientzia-proiektuei STEAM ikuspegia ematea, sakonagoak izan daitezen. Horretarako, Lehen Hezkuntzako 5. eta 6. mailan robotika lantzea aukeratu da, **Maqueen** roboten bidez, **micro:bit** plakak programatuz. 5. mailako ikasleek igogailuak programatzen ikasiko dute, noraino igo edo jaitsi agindu ahal izateko; 6. mailakoek, berriz, oztopoak gainditu eta aginduak betetzen dituzten robot ibiltariak programatuko dituzte.
+
+  Horretaz gain, ikasturtean zehar gainerako irakasleei prestakuntza emanez, hurrengo ikasturteetan STEAM proiektuak beste maila guztietara zabalduko dira, programazioetan islatuz.
+
+  STEAM proiektu hau LHko 3. zikloko ikasleekin gauzatuko da, 5. eta 6. mailakoekin hain zuzen ere. Ibaibe bi lerroko eskola denez, proiektua 5. eta 6. mailako bi taldeekin gauzatuko da (A eta B gelak); beraz, 98 ikaslek hartuko dute parte.
+
+  Proiektua diziplinartekoa izango da, eta ikasgai hauek landuko dira: Matematika, Euskara, Gaztelania, Ingelesa, Arte Hezkuntza, Natur Zientziak eta Teknologia, nahiz eta gehienbat STEAM siglek biltzen dituzten gaietan zentratuko den.
+
+  Ikasleen pentsamendu zientifikoa, arazoak ebazteko gaitasuna eta sormena lantzeko, ikerketa zientifikoan oinarrituko da. Terrarium baten barruan ekosistema ezberdinak sortuko dira, eta tenperatura eta hezetasuna kanpotik kontrolatu ahal izango dira. Horretaz gain, ikasleek eskolako beste mailetako umeei eta gurasoei zuzendutako tailerrak antolatuko dituzte, proiektuaren berri emateko.
+
+  Era berean, proiektuak jarduera batzuk modu telematikoan egiteko aukera ematen du, domotizazioaren eta webcam bidezko kontrolaren bitartez. Horri esker, komunitatean edo eskolan ez dauden pertsonek ere proiektua jarraitu ahal izango dute.
+testua_es: |
+  Ibaibe Herri Ikastetxea es una comunidad de aprendizaje que trabaja por proyectos. Uno de los objetivos educativos es dar un enfoque STEAM a los proyectos científicos que se realizan en la escuela para hacerlos más profundos. Para ello, se ha elegido trabajar la robótica en 5º y 6º de Primaria a través de los robots **Maqueen**, programando placas **micro:bit**. El alumnado de 5º aprenderá a programar ascensores para poder ordenar hasta dónde subir o bajar, y el de 6º programará robots que se desplazan, salvan obstáculos y cumplen las órdenes programadas.
+
+  Además, formando a lo largo del curso al resto del profesorado, en los próximos cursos los proyectos STEAM se extenderán a todos los demás cursos, reflejándose en las programaciones.
+
+  Este proyecto STEAM se llevará a cabo con el alumnado del 3er ciclo de Primaria, concretamente de 5º y 6º. Como Ibaibe es una escuela de dos líneas, el proyecto se realizará con los dos grupos de 5º y 6º (aulas A y B), por lo que participarán 98 alumnos y alumnas.
+
+  Es un proyecto interdisciplinar en el que se trabajarán estas materias: Matemáticas, Euskera, Castellano, Inglés, Educación Artística, Ciencias Naturales y Tecnología, aunque se centrará sobre todo en los temas que abarcan las siglas STEAM.
+
+  Para trabajar el pensamiento científico, la resolución de problemas y la creatividad, el proyecto se basará en la investigación científica. Dentro de un terrario se crearán diferentes ecosistemas en los que se podrá controlar la temperatura y la humedad desde el exterior. Además, el alumnado organizará talleres dirigidos a niños y niñas de otros cursos, y a madres y padres, para darles a conocer el proyecto.
+
+  Asimismo, el proyecto permite realizar algunas actividades de forma telemática, mediante la domotización y el control por webcam. Así, las personas que no están en la comunidad ni en la escuela también pueden seguir el proyecto.

@@ -1,0 +1,36 @@
+---
+pagination:
+  data: edukia.langs
+  size: 1
+  alias: lang
+permalink: "{{ '/mediateka/' if lang == 'eu' else '/es/mediateka/' }}"
+layout: oinarria.njk
+eleventyComputed:
+  altUrl: "{{ '/es/mediateka/' if lang == 'eu' else '/mediateka/' }}"
+  title: Mediateka
+  atala: mediateka
+---
+{% from "ik.njk" import ik with context %}
+{%- set T = i18n[lang] -%}
+{%- set ogia = [{ "izena": T.hasiera, "url": ('/' if lang == 'eu' else '/es/') }] -%}
+{%- set buruTit = T.mediateka -%}
+{%- set buruSarrera = T.mediatekaSarrera -%}
+{%- set buruIkonoa = "argazkia" -%}
+{%- set koloreak = ["var(--arrosa)", "var(--urdin-ilun)", "#c4620a", "var(--morea)", "var(--gorria)", "#4f8a24"] -%}
+{% include "orri-burua.njk" %}
+<div class="zab band">
+  {% for k in edukia.ikasturteak %}
+  <section class="ikasturtea" aria-labelledby="ik-{{ loop.index }}">
+    <h2 id="ik-{{ loop.index }}">{{ k.ikasturtea }} <small>{{ T.ikasturtea }}</small></h2>
+    <ul class="albumak">
+      {% for m in k.albumak %}
+      {% set esteka = m | t('esteka', lang) %}
+      <li><a class="albuma" style="background:{{ koloreak[loop.index0 % 6] }}" href="{{ esteka | u }}"{% if esteka.startsWith('http') %} target="_blank" rel="noopener"{% endif %}>
+        <span class="irudia">{% if m.azala %}<img src="{{ m.azala | u }}" alt="" loading="lazy">{% else %}{{ ik(m.ikonoa or "argazkia") }}{% endif %}</span>
+        <span class="izena">{{ m | t('izenburua', lang) }}<small>{{ ik("bideoa" if m.bideoa else "argazkia") }}{{ T.albumaIkusi }}</small></span>
+      </a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>

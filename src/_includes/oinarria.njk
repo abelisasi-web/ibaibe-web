@@ -1,0 +1,93 @@
+{% from "ik.njk" import ik with context %}
+{%- set T = i18n[lang] -%}
+{%- set G = edukia.gunea -%}
+{%- set beste = edukia.besteHizk[lang] -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} · {% endif %}{{ G.izena }}</title>
+{% if env.preview %}<meta name="claude:search" content="{{ 'Webgune elebiduna (euskara eta gaztelania) Ibaibe Herri Ikastetxearentzat, Barakaldoko Haur eta Lehen Hezkuntzako eskola publikoa. Berriak, ordutegiak, egutegia, matrikula, jantokia, proiektuak eta mediateka biltzen ditu, irudi koloretsuekin eta eskolako logoarekin. Ikastetxe baten webgune ofiziala, school website.' }}">{% endif %}
+<meta name="description" content="{{ deskribapena or (G | t('deskribapena', lang)) }}">
+<link rel="icon" type="image/png" href="{{ '/assets/img/favicon.png' | u }}">
+<link rel="apple-touch-icon" href="{{ '/assets/img/ikonoa-180.png' | u }}">
+<link rel="stylesheet" href="{{ '/assets/css/gunea.css' | u }}">
+{% if altUrl %}<link rel="alternate" hreflang="{{ beste }}" href="{{ altUrl | u }}">{% endif %}
+<meta name="theme-color" content="#c8312a">
+</head>
+<body>
+<a class="jauzi" href="#edukia">{{ T.jauzi }}</a>
+{% if G.abisua and G.abisua.aktibo %}
+<div class="abisua"><div class="zab">{{ ik("iragarkia") }}<span>{% if G.abisua.esteka %}<a href="{{ G.abisua.esteka | u }}">{{ G.abisua | t('testua', lang) }}</a>{% else %}{{ G.abisua | t('testua', lang) }}{% endif %}</span></div></div>
+{% endif %}
+<header class="goiburua">
+  <div class="zab">
+    <a class="marka" href="{{ ('/' if lang == 'eu' else '/es/') | u }}">
+      <img src="{{ '/assets/img/logo-160.webp' | u }}" alt="" width="136" height="160">
+      <span><b>Ibaibe Herri Ikastetxea</b><small>{{ G | t('motza', lang) }}</small></span>
+    </a>
+    <button class="menu-bot" id="menu-bot" aria-expanded="false" aria-controls="nab">{{ ik("menua") }}<span>{{ T.menua }}</span></button>
+    <nav class="nab" id="nab" aria-label="{{ T.menua }}">
+      <ul>
+        {% for a in edukia.atalak %}
+        <li>
+          <details>
+            <summary{% if atala == a.id %} aria-current="page"{% endif %}>{{ a | t('izenburua', lang) }} {{ ik("behera") }}</summary>
+            <ul class="azpi">
+              {% for o in a.orriak %}<li><a href="{{ o.url[lang] | u }}"{% if page.url == o.url[lang] %} aria-current="page"{% endif %}>{{ o | t('izenburua', lang) }}</a></li>{% endfor %}
+              <li class="guztia"><a href="{{ a.url[lang] | u }}">{{ a | t('izenburua', lang) }} →</a></li>
+            </ul>
+          </details>
+        </li>
+        {% endfor %}
+        <li><a href="{{ ('/berriak/' if lang == 'eu' else '/es/novedades/') | u }}"{% if atala == 'berriak' %} aria-current="page"{% endif %}>{{ T.berriak }}</a></li>
+        <li><a href="{{ ('/mediateka/' if lang == 'eu' else '/es/mediateka/') | u }}"{% if atala == 'mediateka' %} aria-current="page"{% endif %}>{{ T.mediateka }}</a></li>
+        <li><a href="{{ ('/harremanetarako/' if lang == 'eu' else '/es/contacto/') | u }}"{% if atala == 'harremanak' %} aria-current="page"{% endif %}>{{ T.harremanak }}</a></li>
+      </ul>
+      <div class="hizk" role="group" aria-label="Hizkuntza / Idioma">
+        {% if lang == 'eu' %}<span aria-current="true">EU</span><a href="{{ altUrl | u }}" hreflang="es" lang="es" title="Castellano">ES</a>
+        {% else %}<a href="{{ altUrl | u }}" hreflang="eu" lang="eu" title="Euskara">EU</a><span aria-current="true">ES</span>{% endif %}
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="edukia">
+{{ content | safe }}
+</main>
+<footer class="oina">
+  <div class="oin-marra"></div>
+  <div class="zab">
+    <div>
+      <div class="marka-oina"><img src="{{ '/assets/img/logo-160.webp' | u }}" alt="" width="54" height="64"><b>Ibaibe<br>Herri Ikastetxea</b></div>
+      <p>{{ G.helbidea }}</p>
+      <p><a href="tel:{{ G.telefonoa | replace(' ', '') }}">{{ G.telefonoa }}</a> · <a href="mailto:{{ G.posta }}">{{ G.posta }}</a></p>
+      <div class="sareak">
+        {% if G.facebook %}<a href="{{ G.facebook }}" target="_blank" rel="noopener" aria-label="Facebook">{{ ik("facebook") }}</a>{% endif %}
+        {% if G.instagram %}<a href="{{ G.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{{ ik("instagram") }}</a>{% endif %}
+      </div>
+    </div>
+    {% for a in edukia.atalak %}
+    <div>
+      <h2><a href="{{ a.url[lang] | u }}">{{ a | t('izenburua', lang) }}</a></h2>
+      <ul>{% for o in a.orriak | limit(7) %}<li><a href="{{ o.url[lang] | u }}">{{ o | t('izenburua', lang) }}</a></li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="oin-behea"><div class="zab"><span>© {{ T.egilea }}</span><span>{{ T.pribatutasuna }}</span></div></div>
+</footer>
+<script>
+{
+  const bot = document.getElementById("menu-bot"), nab = document.getElementById("nab");
+  bot.addEventListener("click", () => {
+    const ireki = nab.classList.toggle("ireki");
+    bot.setAttribute("aria-expanded", ireki);
+  });
+  const xs = [...document.querySelectorAll(".nab details")];
+  xs.forEach(d => d.addEventListener("toggle", () => { if (d.open) xs.forEach(o => { if (o !== d) o.open = false; }); }));
+  document.addEventListener("click", e => { if (!e.target.closest(".nab details")) xs.forEach(d => d.open = false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") { xs.forEach(d => d.open = false); nab.classList.remove("ireki"); bot.setAttribute("aria-expanded", false); } });
+}
+</script>
+</body>
+</html>

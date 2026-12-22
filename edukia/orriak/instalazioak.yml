@@ -1,0 +1,50 @@
+atala: gure-eskola
+ordena: 4
+ikonoa: eraikina
+slug_eu: gure-instalazioak
+slug_es: nuestras-instalaciones
+izenburua_eu: Gure instalazioak
+izenburua_es: Nuestras instalaciones
+laburpena_eu: Haur Hezkuntzako eta Lehen Hezkuntzako gelak, jantokiak, liburutegia, laborategia, gimnasioa eta jolastokiak.
+laburpena_es: Aulas, comedores, biblioteca, laboratorio, gimnasio y patios de Infantil y Primaria.
+testua_eu: |
+  ## Haur Hezkuntza
+
+  - Haur Hezkuntzako jolastokia
+  - 2 urteko gela
+  - 2-3 urteko jantokia
+  - Haur Hezkuntzako gelak
+  - 4-5 urteko jantokia
+  - Psikomotrizitate gela (psikogela)
+
+  ## Lehen Hezkuntza
+
+  - Lehen Hezkuntzako pasabidea
+  - Ostadar gela
+  - 2. zikloko gelak
+  - Liburutegia
+  - Laborategia
+  - Lehen Hezkuntzako jantokia
+  - Gimnasioa
+  - Lehen Hezkuntzako jolastokia eta patioa
+testua_es: |
+  ## Educación Infantil
+
+  - Patio de Educación Infantil
+  - Aula de 2 años
+  - Comedor de 2-3 años
+  - Aulas de Educación Infantil
+  - Comedor de 4-5 años
+  - Aula de psicomotricidad
+
+  ## Educación Primaria
+
+  - Pasillo de Primaria
+  - Aula Arcoíris (Ostadar gela)
+  - Aulas de 2º ciclo
+  - Biblioteca
+  - Laboratorio
+  - Comedor de Primaria
+  - Gimnasio
+  - Patio de Educación Primaria
+galeria: []

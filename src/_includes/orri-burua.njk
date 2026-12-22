@@ -1,0 +1,10 @@
+<section class="orri-burua a-{{ atala }}">
+  <div class="zab">
+    <span class="ikono">{{ ik(buruIkonoa or "info") }}</span>
+    <div>
+      {% if ogia %}<ol class="ogia">{% for o in ogia %}<li><a href="{{ o.url | u }}">{{ o.izena }}</a></li>{% endfor %}</ol>{% endif %}
+      <h1>{{ buruTit }}</h1>
+      {% if buruSarrera %}<p>{{ buruSarrera }}</p>{% endif %}
+    </div>
+  </div>
+</section>

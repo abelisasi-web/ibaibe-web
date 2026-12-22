@@ -1,0 +1,17 @@
+data: 2026-02-01
+data_motza: true
+ikonoa: aldizkaria
+izenburua_eu: Ibaiberriak 43
+izenburua_es: Ibaiberriak 43
+laburpena_eu: Gure aldizkariaren 43. edizioa ikusgai!
+laburpena_es: ¡Ya disponible la 43ª edición de nuestra revista!
+testua_eu: |
+  Gure **Ibaiberriak** aldizkariaren 43. edizioa ikusgai dago. Aurreko zenbakiak [Ibaiberriak](/proiektuak/ibaiberriak/) orrian.
+testua_es: |
+  Ya está disponible la 43ª edición de nuestra revista **Ibaiberriak**. Los números anteriores están en la página de [Ibaiberriak](/es/proyectos/ibaiberriak/).
+estekak:
+  - testua_eu: Ibaiberriak 43 irakurri
+    testua_es: Leer Ibaiberriak 43
+    esteka_eu: https://drive.google.com/file/d/1ESI9Aj_lzZ6zRGUkvp1UrrK33D3rVYGS/view
+    esteka_es: https://drive.google.com/file/d/1uHmhgH6-ZDAs8-ARU5KupAGwo5g68_nJ/view
+    ikonoa: aldizkaria

@@ -1,0 +1,264 @@
+/* Ibaibe Herri Ikastetxea — estiloak */
+@font-face{font-family:"Oswald";font-weight:600;font-display:swap;src:url(../fonts/oswald-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Oswald";font-weight:700;font-display:swap;src:url(../fonts/oswald-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:400;font-display:swap;src:url(../fonts/nunito-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/nunito-sans-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:700;font-display:swap;src:url(../fonts/nunito-sans-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:800;font-display:swap;src:url(../fonts/nunito-sans-latin-800-normal.woff2) format("woff2")}
+
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#ffffff,#16131b);
+  --bg2:light-dark(#fff6ea,#211b26);
+  --ink:light-dark(#1f1a26,#f5efe7);
+  --mute:light-dark(#5d5566,#c2b8c9);
+  --line:light-dark(#eadfd3,#3a3142);
+  --gorria:#c8312a; --gorria-ilun:#a12620;
+  --urdina:light-dark(#137a94,#2a9cb8); --urdin-ilun:#0d5a6d;
+  --laranja:#f29a1e; --arrosa:#d93f76; --berdea:#6fa83a; --morea:#5b3a8e;
+  --oin:light-dark(#2a1f3d,#0e0b12);
+  --r:18px;
+  --zab:1240px;
+  --tit:"Oswald","Arial Narrow",Impact,sans-serif;
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--urdina);text-underline-offset:3px}
+a:hover{color:var(--gorria)}
+:focus-visible{outline:3px solid var(--laranja);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--tit);font-weight:700;line-height:1.08;letter-spacing:.005em;margin:0 0 .5em}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:clamp(21px,2vw,24px);font-weight:600}
+p{margin:0 0 1em}
+.zab{max-width:var(--zab);margin-inline:auto;padding-inline:max(20px,4vw)}
+.band{padding-block:clamp(40px,6vw,88px)}
+.jauzi{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;z-index:50}
+.jauzi:focus{left:12px}
+.ik{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.14em}
+.botoia{display:inline-flex;align-items:center;gap:.55em;min-height:48px;padding:.7em 1.25em;border-radius:999px;background:var(--gorria);color:#fff;font-weight:800;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.botoia:hover{background:var(--gorria-ilun);color:#fff;transform:translateY(-1px)}
+.botoia.argia{background:#fff;color:var(--urdin-ilun)}
+.botoia.argia:hover{background:#fff3df;color:var(--gorria)}
+.botoia.lerroa{background:transparent;border-color:currentColor;color:var(--gorria)}
+.botoia.lerroa:hover{background:var(--gorria);color:#fff;border-color:var(--gorria)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* GOIBURUA */
+.goiburua{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.goiburua .zab{display:flex;align-items:center;gap:18px;min-height:76px}
+.marka{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);margin-inline-end:auto}
+.marka img{width:auto;height:56px}
+.marka b{font-family:var(--tit);font-weight:700;font-size:21px;line-height:1;color:var(--gorria);display:block}
+.marka small{display:block;font-size:13px;color:var(--mute);font-weight:700;margin-top:3px}
+.nab{display:flex;align-items:center;gap:2px}
+.nab>ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.nab li{position:relative}
+.nab a,.nab summary{display:flex;align-items:center;gap:6px;min-height:44px;padding:8px 12px;border-radius:10px;color:var(--ink);font-weight:800;font-size:16px;text-decoration:none;cursor:pointer;list-style:none}
+.nab summary::-webkit-details-marker{display:none}
+.nab a:hover,.nab summary:hover,.nab [aria-current=page]{background:var(--bg2);color:var(--gorria)}
+.nab details .ik{font-size:14px;transition:transform .2s}
+.nab details[open] .ik{transform:rotate(180deg)}
+.azpi{position:absolute;top:calc(100% + 6px);left:0;min-width:260px;background:var(--bg);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgb(30 20 40 / .14);padding:8px;list-style:none;margin:0}
+.azpi a{font-weight:700;font-size:15px}
+.azpi .guztia a{color:var(--urdina)}
+.hizk{display:flex;border:2px solid var(--line);border-radius:999px;padding:3px;margin-inline-start:6px}
+.hizk a,.hizk span{min-width:44px;min-height:36px;display:grid;place-items:center;border-radius:999px;font-weight:800;font-size:14px;text-decoration:none;color:var(--mute)}
+.hizk span{background:var(--gorria);color:#fff}
+.menu-bot{display:none;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:none;color:var(--ink);font:800 16px "Nunito Sans",sans-serif;cursor:pointer}
+@media (max-width:1060px){
+  .menu-bot{display:inline-flex}
+  .nab{position:fixed;inset:76px 0 auto 0;max-height:calc(100dvh - 76px);overflow:auto;background:var(--bg);border-bottom:1px solid var(--line);padding:12px max(20px,4vw) 24px;flex-direction:column;align-items:stretch;display:none;box-shadow:0 30px 40px rgb(30 20 40 / .12)}
+  .nab.ireki{display:flex}
+  .nab>ul{flex-direction:column}
+  .azpi{position:static;box-shadow:none;border:0;padding:0 0 6px 14px;min-width:0}
+  .hizk{align-self:flex-start;margin:10px 0 0}
+}
+@media (max-width:520px){.marka small{display:none}.marka img{height:48px}.marka b{font-size:18px}}
+
+/* ABISUA */
+.abisua{background:var(--laranja);color:#2a1606;font-weight:800}
+.abisua .zab{display:flex;align-items:center;gap:12px;min-height:48px;padding-block:8px}
+.abisua a{color:inherit}
+
+/* AZALA (hasiera) */
+.azala{background:var(--urdina);color:#fff;overflow:hidden}
+.azala .zab{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.45fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(36px,5vw,72px)}
+.azala h1{color:#fff;font-size:clamp(40px,5.6vw,66px)}
+.azala .sarrera{font-size:clamp(18px,1.6vw,21px);max-width:34em;color:#eef9fb}
+.azala .botoiak{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.azala .botoia:not(.argia){background:var(--gorria)}
+.etiketak{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.etiketak li{background:rgb(255 255 255 / .16);border-radius:999px;padding:4px 12px;font-weight:800;font-size:14px}
+.azal-irudia{border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgb(5 40 50 / .35);aspect-ratio:11/5}
+.azal-irudia svg,.azal-irudia img{width:100%;height:100%;display:block;object-fit:cover}
+@media (max-width:1000px){.azala .zab{grid-template-columns:1fr}.azal-irudia{order:-1}}
+
+/* LASTERBIDEAK */
+.laster{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:-34px;position:relative;z-index:2}
+.laster a{display:flex;flex-direction:column;gap:10px;min-height:150px;padding:22px;border-radius:var(--r);color:#fff;text-decoration:none;font-family:var(--tit);font-size:23px;font-weight:600;line-height:1.1;box-shadow:0 12px 28px rgb(30 20 40 / .16);transition:transform .15s}
+.laster a:hover{transform:translateY(-3px);color:#fff}
+.laster .ik{font-size:34px;stroke-width:1.8}
+.laster small{font:700 15px/1.35 "Nunito Sans",sans-serif;opacity:.92;margin-top:auto}
+.k-gorria{background:var(--gorria)}.k-laranja{background:#e07f0c}.k-urdina{background:var(--urdin-ilun)}.k-arrosa{background:var(--arrosa)}.k-berdea{background:#4f8a24}.k-morea{background:var(--morea)}
+@media (max-width:900px){.laster{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.laster a{min-height:120px;font-size:20px;padding:18px}}
+
+/* ATALAK */
+.atal-buru{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.atal-buru h2{margin:0}
+.atal-buru a{font-weight:800;display:inline-flex;align-items:center;gap:6px}
+
+/* BERRIAK */
+.berriak{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.berria{display:flex;flex-direction:column;border-radius:var(--r);overflow:hidden;background:var(--bg);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.berria:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgb(30 20 40 / .12);color:var(--ink)}
+.berria .irudia{aspect-ratio:16/9;display:grid;place-items:center;color:#fff;overflow:hidden}
+.berria .irudia img{width:100%;height:100%;object-fit:cover}
+.berria .irudia .ik{font-size:54px;stroke-width:1.5;opacity:.95}
+.berria .gorputza{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.berria time{font-size:14px;font-weight:800;color:var(--gorria)}
+.berria h3{margin:0;font-size:22px}
+.berria p{margin:0;color:var(--mute);font-size:16px}
+.berria .finko{align-self:start;font-size:13px;font-weight:800;background:var(--laranja);color:#2a1606;border-radius:999px;padding:2px 10px}
+.berriak.lehena .berria:first-child{grid-column:span 2;flex-direction:row}
+.berriak.lehena .berria:first-child .irudia{aspect-ratio:auto;flex:1.1;min-height:260px}
+.berriak.lehena .berria:first-child .gorputza{flex:1;justify-content:center;padding:28px}
+.berriak.lehena .berria:first-child h3{font-size:30px}
+@media (max-width:900px){.berriak{grid-template-columns:repeat(2,minmax(0,1fr))}.berriak.lehena .berria:first-child{grid-column:1/-1}}
+@media (max-width:620px){.berriak{grid-template-columns:1fr}.berriak.lehena .berria:first-child{flex-direction:column}.berriak.lehena .berria:first-child .irudia{min-height:0;aspect-ratio:16/9}}
+
+/* DATU GAKOAK */
+.datuak{background:var(--gorria);color:#fff}
+.datuak .zab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr);gap:clamp(24px,4vw,64px);align-items:center}
+.datuak h2{color:#fff}
+.datuak p{color:#ffe9e4}
+.datuak ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;border-radius:var(--r);overflow:hidden}
+.datuak li{background:rgb(255 255 255 / .1);padding:22px 24px}
+.datuak b{display:block;font-family:var(--tit);font-size:clamp(34px,4vw,50px);line-height:1;color:#ffd08a}
+.datuak span{font-weight:700}
+@media (max-width:860px){.datuak .zab{grid-template-columns:1fr}}
+
+/* TXARTELAK (proiektuak, orriak) */
+.txartelak{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.txartela{display:flex;gap:14px;align-items:flex-start;height:100%;padding:20px;border-radius:var(--r);background:var(--bg2);text-decoration:none;color:var(--ink);transition:background .15s,transform .15s}
+.txartela:hover{transform:translateY(-2px);color:var(--ink);background:color-mix(in srgb,var(--bg2) 70%,var(--laranja) 30%)}
+.txartela .ikono{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:#fff;font-size:26px}
+.txartela b{display:block;font-family:var(--tit);font-weight:600;font-size:21px;line-height:1.15;margin-bottom:4px}
+.txartela span{font-size:15px;color:var(--mute);display:block;line-height:1.45}
+.koloreak>li:nth-child(6n+1) .ikono{background:var(--gorria)}
+.koloreak>li:nth-child(6n+2) .ikono{background:var(--urdina)}
+.koloreak>li:nth-child(6n+3) .ikono{background:#e07f0c}
+.koloreak>li:nth-child(6n+4) .ikono{background:var(--arrosa)}
+.koloreak>li:nth-child(6n+5) .ikono{background:var(--morea)}
+.koloreak>li:nth-child(6n+6) .ikono{background:#4f8a24}
+.krema{background:var(--bg2)}
+.krema .txartela{background:var(--bg)}
+
+/* ORRI-BURUA */
+.orri-burua{color:#fff;background:var(--urdin-ilun)}
+.orri-burua.a-familiak{background:var(--gorria)}
+.orri-burua.a-proiektuak{background:var(--morea)}
+.orri-burua.a-berriak{background:#b3560a}
+.orri-burua.a-mediateka{background:var(--arrosa)}
+.orri-burua .zab{padding-block:clamp(30px,5vw,64px);display:flex;gap:22px;align-items:center}
+.orri-burua .ikono{flex:none;width:clamp(64px,8vw,96px);aspect-ratio:1;border-radius:24px;background:rgb(255 255 255 / .16);display:grid;place-items:center;font-size:clamp(32px,4vw,48px)}
+.orri-burua h1{color:#fff;margin:0}
+.orri-burua p{margin:.5em 0 0;font-size:clamp(17px,1.5vw,20px);max-width:40em;color:rgb(255 255 255 / .9)}
+.ogia{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 10px;padding:0;font-size:15px;font-weight:700}
+.ogia a{color:#fff;opacity:.85}
+.ogia li+li::before{content:"›";margin-inline-end:6px;opacity:.7}
+@media (max-width:560px){.orri-burua .zab{flex-direction:column;align-items:flex-start}}
+
+/* ORRI-GORPUTZA */
+.orria{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(28px,5vw,72px);align-items:start}
+@media (max-width:900px){.orria{grid-template-columns:1fr}}
+.testua{max-width:72ch}
+.testua h2{font-size:clamp(24px,2.6vw,32px);margin-top:1.4em;color:var(--gorria)}
+.testua h3{margin-top:1.2em;color:var(--urdina)}
+.testua h2:first-child,.testua h3:first-child{margin-top:0}
+.testua ul,.testua ol{padding-inline-start:1.3em;margin:0 0 1.1em}
+.testua li{margin-bottom:.35em}
+.testua li::marker{color:var(--gorria)}
+.testua blockquote{margin:1.2em 0;padding:16px 20px;border-radius:14px;background:var(--bg2);font-size:18px}
+.testua img{border-radius:14px;margin:1em 0}
+.testua table{border-collapse:collapse;width:100%;font-size:16px}
+.testua th,.testua td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}
+.taula{overflow-x:auto}
+.alboa{display:flex;flex-direction:column;gap:18px;position:sticky;top:96px}
+@media (max-width:900px){.alboa{position:static}}
+.kutxa{background:var(--bg2);border-radius:var(--r);padding:20px}
+.kutxa h2{font-size:20px;margin:0 0 10px;color:var(--ink)}
+.kutxa ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.kutxa a{display:flex;gap:10px;align-items:center;min-height:44px;padding:8px 10px;border-radius:10px;font-weight:700;text-decoration:none;color:var(--ink)}
+.kutxa a:hover,.kutxa a[aria-current=page]{background:var(--bg);color:var(--gorria)}
+.kutxa a[aria-current=page]{box-shadow:inset 3px 0 0 var(--gorria)}
+.kutxa .ik{color:var(--gorria);font-size:18px}
+.dokak{display:grid;gap:10px;list-style:none;margin:0 0 1.5em;padding:0}
+.dokak a{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;border:2px solid var(--line);text-decoration:none;color:var(--ink);font-weight:800;min-height:56px}
+.dokak a:hover{border-color:var(--gorria);color:var(--gorria)}
+.dokak .ik{font-size:22px;color:var(--gorria)}
+.dokak .ik:last-child{margin-inline-start:auto;color:var(--mute);font-size:18px}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin:1em 0 1.5em}
+.galeria img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.semeak{margin-top:2.2em}
+.semeak h2{margin-bottom:.7em}
+
+/* MEDIATEKA */
+.ikasturtea{margin-bottom:clamp(28px,4vw,48px)}
+.ikasturtea h2{display:flex;align-items:baseline;gap:12px}
+.ikasturtea h2 small{font:800 16px "Nunito Sans",sans-serif;color:var(--mute)}
+.albumak{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.albuma{display:flex;flex-direction:column;height:100%;border-radius:var(--r);overflow:hidden;text-decoration:none;color:#fff;transition:transform .15s}
+.albuma:hover{transform:translateY(-3px);color:#fff}
+.albuma .irudia{aspect-ratio:4/3;display:grid;place-items:center;font-size:46px}
+.albuma .irudia img{width:100%;height:100%;object-fit:cover}
+.albuma .izena{padding:12px 16px 16px;font-family:var(--tit);font-weight:600;font-size:20px;line-height:1.15;background:rgb(0 0 0 / .18);flex:1;display:flex;flex-direction:column;gap:4px}
+.albuma .izena small{font:700 14px "Nunito Sans",sans-serif;opacity:.9;display:flex;align-items:center;gap:6px}
+
+/* HARREMANAK */
+.harreman-sareta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:860px){.harreman-sareta{grid-template-columns:1fr}}
+.harreman-sareta .kutxa{display:flex;flex-direction:column;gap:6px}
+.harreman-sareta .kutxa .ikono{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--gorria);color:#fff;font-size:26px;margin-bottom:6px}
+.harreman-sareta .kutxa p{margin:0}
+.harreman-sareta .kutxa b{font-size:20px}
+.postak{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.postak li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.postak span{color:var(--mute);font-weight:700}
+
+/* OINA */
+.oina{background:var(--oin);color:#efe8f5;margin-top:0}
+.oina .zab{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:32px;padding-block:56px 28px}
+.oina a{color:#fff;text-decoration:none;font-weight:700}
+.oina a:hover{color:var(--laranja);text-decoration:underline}
+.oina h2{font-size:19px;color:#fff;margin-bottom:12px}
+.oina ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.oina .marka-oina{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.oina .marka-oina img{height:64px;width:auto;background:#fff;border-radius:14px;padding:4px}
+.oina .marka-oina b{font-family:var(--tit);font-size:22px;line-height:1.1}
+.oina p{margin:0 0 6px;color:#d9cfe3}
+.sareak{display:flex;gap:10px;margin-top:12px}
+.sareak a{width:44px;height:44px;border-radius:12px;background:rgb(255 255 255 / .1);display:grid;place-items:center;font-size:22px}
+.oin-behea{border-top:1px solid rgb(255 255 255 / .12)}
+.oin-behea .zab{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:16px 22px;font-size:14px;color:#c6bad2}
+.oin-marra{height:8px;background:linear-gradient(90deg,var(--gorria) 0 20%,var(--laranja) 20% 40%,var(--urdina) 40% 60%,var(--arrosa) 60% 80%,var(--berdea) 80%)}
+@media (max-width:900px){.oina .zab{grid-template-columns:repeat(2,minmax(0,1fr))}.oina .zab>div:first-child{grid-column:1/-1}}
+@media (max-width:480px){.oina .zab{grid-template-columns:1fr}}
+.hutsik{padding:28px;border-radius:var(--r);background:var(--bg2);color:var(--mute);font-weight:700}
+.testua .txartelak,.testua .dokak{padding:0}
+.testua .txartelak>li,.testua .dokak>li{margin:0}
+.testua .txartelak>li::marker,.testua .dokak>li::marker{content:none}
+.testua table{margin:0 0 1.2em}
+.testua thead th{background:var(--bg2);font-weight:800}
+/* Azalaren animazioa */
+.azal-irudia{position:relative}
+.azal-irudia .azala-bot{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border:0;border-radius:50%;background:rgb(20 30 45 / .62);color:#fff;cursor:pointer;display:grid;place-items:center;padding:0}
+.azal-irudia .azala-bot[hidden]{display:none}
+.azal-irudia .azala-bot:hover{background:rgb(20 30 45 / .85)}
+.azal-irudia .azala-bot svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.azala-bot .b-martxan,.azala-bot.geldirik .b-gelditu{display:none}
+.azala-bot.geldirik .b-martxan{display:inline;fill:currentColor}

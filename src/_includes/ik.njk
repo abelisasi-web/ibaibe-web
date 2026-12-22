@@ -1,0 +1,1 @@
+{% macro ik(izena, klasea) %}<svg class="ik{% if klasea %} {{ klasea }}{% endif %}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{{ (ikonoak[izena] or ikonoak["info"]) | safe }}</svg>{% endmacro %}

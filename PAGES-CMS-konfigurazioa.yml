@@ -1,0 +1,442 @@
+# Pages CMS — edizio-panelaren konfigurazioa / configuración del panel de edición
+# https://pagescms.org/docs/configuration/
+
+media:
+  - name: irudiak
+    label: Irudiak / Imágenes
+    input: src/assets/uploads
+    output: /assets/uploads
+    categories: [image]
+    rename: safe
+  - name: dokumentuak
+    label: Dokumentuak / Documentos
+    input: src/assets/docs
+    output: /assets/docs
+    extensions: [pdf, docx, xlsx, pptx, odt, ods]
+    rename: safe
+
+content:
+  # ── BERRIAK / NOVEDADES ─────────────────────────────────────────
+  - name: berriak
+    label: Berriak / Novedades
+    type: collection
+    path: edukia/berriak
+    format: yaml
+    icon: News01
+    filename: '{year}-{month}-{fields.izenburua_eu}.yml'
+    create:
+      label: Berri berria / Nueva novedad
+    view:
+      fields: [izenburua_eu, data, finkatua, ezkutuan]
+      primary: izenburua_eu
+      sort: [data, izenburua_eu]
+      search: [izenburua_eu, izenburua_es]
+      default:
+        sort: data
+        order: desc
+    fields:
+      - name: data
+        label: Data / Fecha
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: data_motza
+        label: Hilabetea bakarrik erakutsi / Mostrar solo mes y año
+        type: boolean
+        default: false
+      - name: izenburua_eu
+        label: Izenburua (euskaraz)
+        type: string
+        required: true
+      - name: izenburua_es
+        label: Título (en castellano) — vacío = se muestra el de euskera
+        type: string
+      - name: laburpena_eu
+        label: Laburpena (euskaraz) — txarteletan agertzen da
+        type: text
+      - name: laburpena_es
+        label: Resumen (en castellano) — aparece en las tarjetas
+        type: text
+      - name: testua_eu
+        label: Testua (euskaraz)
+        type: rich-text
+        options:
+          media: irudiak
+      - name: testua_es
+        label: Texto (en castellano)
+        type: rich-text
+        options:
+          media: irudiak
+      - name: irudia
+        label: Irudi nagusia / Imagen principal
+        description: Aukerakoa. Ez erabili haurren aurpegiak ageri diren argazkirik baimenik gabe. / Opcional. No uses fotos con caras de niños sin autorización.
+        type: image
+        options:
+          media: irudiak
+      - name: galeria
+        label: Argazki-galeria / Galería de fotos
+        type: image
+        options:
+          media: irudiak
+          multiple: { max: 24 }
+      - name: estekak
+        label: Botoiak eta estekak / Botones y enlaces
+        type: object
+        list: true
+        fields:
+          - name: testua_eu
+            label: Testua (eu)
+            type: string
+          - name: testua_es
+            label: Texto (es)
+            type: string
+          - name: esteka_eu
+            label: Esteka (eu) — URLa edo PDFa
+            type: string
+          - name: esteka_es
+            label: Enlace (es) — URL o PDF
+            type: string
+          - name: ikonoa
+            label: Ikonoa / Icono
+            type: select
+            options:
+              values: [kanpoa, dokumentua, egutegia, matrikula, argazkia, bideoa, aldizkaria, posta]
+      - name: ikonoa
+        label: Ikonoa (irudirik ez badago) / Icono (si no hay imagen)
+        type: select
+        default: iragarkia
+        options:
+          values: [iragarkia, eskola, egutegia, matrikula, jantokia, ekintzak, margot, museoa, aldizkaria, solasaldia, zientzia, kirola, natura, bertsoa, hizkuntza, familia, dokumentua]
+      - name: finkatua
+        label: Hasieran finkatu (garrantzitsua) / Fijar en portada (importante)
+        type: boolean
+        default: false
+      - name: ezkutuan
+        label: Ezkutuan (zirriborroa) / Oculta (borrador)
+        type: boolean
+        default: false
+
+  # ── ORRIAK / PÁGINAS ────────────────────────────────────────────
+  - name: orriak
+    label: Orriak / Páginas
+    type: collection
+    path: edukia/orriak
+    format: yaml
+    icon: File01
+    filename: '{fields.slug_eu}.yml'
+    create:
+      label: Orri berria / Nueva página
+    view:
+      fields: [izenburua_eu, atala, gurasoa, ordena]
+      primary: izenburua_eu
+      sort: [atala, ordena, izenburua_eu]
+      search: [izenburua_eu, izenburua_es]
+      default:
+        sort: atala
+        order: asc
+    fields:
+      - name: atala
+        label: Atala / Sección
+        type: select
+        required: true
+        options:
+          values:
+            - { value: gure-eskola, label: Gure eskola / Nuestra escuela }
+            - { value: familiak, label: Familiak / Familias }
+            - { value: proiektuak, label: Proiektuak / Proyectos }
+      - name: gurasoa
+        label: Orri nagusia (azpiorria bada) / Página madre (si es subpágina)
+        description: Orri nagusiaren fitxategi-izena, adib. "ibaikom". Hutsik utzi menuan agertzeko. / Nombre de archivo de la página madre, p. ej. "ibaikom". Vacío para que salga en el menú.
+        type: string
+      - name: ordena
+        label: Ordena / Orden
+        type: number
+        default: 50
+      - name: izenburua_eu
+        label: Izenburua (euskaraz)
+        type: string
+        required: true
+      - name: izenburua_es
+        label: Título (en castellano) — vacío = se muestra el de euskera
+        type: string
+      - name: slug_eu
+        label: URLa (euskaraz), adib. gure-instalazioak
+        type: string
+        required: true
+        pattern: "^[a-z0-9-]+$"
+      - name: slug_es
+        label: URL (castellano), p. ej. nuestras-instalaciones
+        type: string
+        required: true
+        pattern: "^[a-z0-9-]+$"
+      - name: laburpena_eu
+        label: Laburpena (euskaraz)
+        type: text
+      - name: laburpena_es
+        label: Resumen (en castellano)
+        type: text
+      - name: testua_eu
+        label: Testua (euskaraz)
+        type: rich-text
+        options:
+          media: irudiak
+      - name: testua_es
+        label: Texto (en castellano)
+        type: rich-text
+        options:
+          media: irudiak
+      - name: irudia
+        label: Irudi nagusia / Imagen principal
+        type: image
+        options:
+          media: irudiak
+      - name: galeria
+        label: Argazki-galeria / Galería de fotos
+        type: image
+        options:
+          media: irudiak
+          multiple: { max: 40 }
+      - name: dokumentuak
+        label: Dokumentuak eta estekak / Documentos y enlaces
+        type: object
+        list: true
+        fields:
+          - name: izena_eu
+            label: Izena (eu)
+            type: string
+          - name: izena_es
+            label: Nombre (es)
+            type: string
+          - name: esteka
+            label: Esteka (URLa edo igotako PDFa) / Enlace (URL o PDF subido)
+            type: string
+          - name: soilik
+            label: Hizkuntza bakarrean? / ¿Solo en un idioma?
+            type: select
+            options:
+              values:
+                - { value: '', label: Bietan / En los dos }
+                - { value: eu, label: Euskaraz bakarrik }
+                - { value: es, label: Solo en castellano }
+          - name: ikonoa
+            label: Ikonoa / Icono
+            type: select
+            options:
+              values: [dokumentua, egutegia, bideoa, aldizkaria, museoa, kanpoa]
+      - name: ikonoa
+        label: Ikonoa / Icono
+        type: select
+        options:
+          values: [eskola, historia, txapela, ikaskomunitatea, margot, eraikina, elkarlana, familia, egutegia, matrikula, jantokia, goiztiarrak, ekintzak, hizkuntza, steam, sarea, dokumentua, museoa, irratia, aldizkaria, baratza, bertsoa, solasaldia, zientzia, kirola, natura, liburutegia]
+      - name: ezkutuan
+        label: Ezkutuan / Oculta
+        type: boolean
+        default: false
+
+  # ── MEDIATEKA ───────────────────────────────────────────────────
+  - name: mediateka
+    label: Mediateka (albumak / álbumes)
+    type: collection
+    path: edukia/mediateka
+    format: yaml
+    icon: Camera01
+    filename: '{fields.ikasturtea}-{fields.izenburua_eu}.yml'
+    create:
+      label: Album berria / Nuevo álbum
+    view:
+      fields: [izenburua_eu, ikasturtea, ordena]
+      primary: izenburua_eu
+      sort: [ikasturtea, ordena]
+      default:
+        sort: ikasturtea
+        order: desc
+    fields:
+      - name: ikasturtea
+        label: Ikasturtea / Curso (adib. 2026-2027)
+        type: string
+        required: true
+        pattern: "^[0-9]{4}-[0-9]{4}$"
+      - name: ordena
+        label: Ordena / Orden
+        type: number
+        default: 50
+      - name: izenburua_eu
+        label: Izenburua (euskaraz)
+        type: string
+        required: true
+      - name: izenburua_es
+        label: Título (en castellano) — vacío = se muestra el de euskera
+        type: string
+      - name: esteka_eu
+        label: Albumaren esteka (eu) — Drive karpeta, Google Photos, YouTube…
+        type: string
+      - name: esteka_es
+        label: Enlace del álbum (es)
+        type: string
+      - name: azala
+        label: Azaleko argazkia / Foto de portada
+        type: image
+        options:
+          media: irudiak
+      - name: bideoa
+        label: Bideoak ditu / Tiene vídeos
+        type: boolean
+      - name: ikonoa
+        label: Ikonoa (azalik ez badago) / Icono (si no hay portada)
+        type: select
+        options:
+          values: [argazkia, margot, natura, zientzia, kirola, jantokia, museoa, bertsoa, hizkuntza, ikaskomunitatea, baratza]
+      - name: ezkutuan
+        label: Ezkutuan / Oculto
+        type: boolean
+        default: false
+
+  # ── GUNEA / AJUSTES DEL SITIO ───────────────────────────────────
+  - name: gunea
+    label: Gunearen ezarpenak / Ajustes del sitio
+    type: file
+    path: edukia/gunea.yml
+    icon: Settings01
+    fields:
+      - name: izena
+        label: Ikastetxearen izena / Nombre del centro
+        type: string
+      - name: motza_eu
+        label: Azpititulua goiburuan (eu)
+        type: string
+      - name: motza_es
+        label: Subtítulo en la cabecera (es)
+        type: string
+      - name: deskribapena_eu
+        label: Deskribapena bilatzaileentzat (eu)
+        type: text
+      - name: deskribapena_es
+        label: Descripción para buscadores (es)
+        type: text
+      - name: helbidea
+        label: Helbidea / Dirección
+        type: string
+      - name: telefonoa
+        label: Telefonoa / Teléfono
+        type: string
+      - name: posta
+        label: Posta nagusia / Correo principal
+        type: string
+      - name: mapa
+        label: Maparen esteka / Enlace al mapa
+        type: string
+      - name: facebook
+        type: string
+      - name: instagram
+        type: string
+      - name: ordutegia_eu
+        label: Harrera-ordutegia (eu) — aukerakoa
+        type: string
+      - name: ordutegia_es
+        label: Horario de atención (es) — opcional
+        type: string
+      - name: harreman_sarrera_eu
+        label: Harremanetarako orriaren sarrera (eu)
+        type: string
+      - name: harreman_sarrera_es
+        label: Introducción de la página de contacto (es)
+        type: string
+      - name: berriak_sarrera_eu
+        label: Berrien orriaren sarrera (eu)
+        type: string
+      - name: berriak_sarrera_es
+        label: Introducción de la página de novedades (es)
+        type: string
+      - name: hasierakoBerriak
+        label: Hasieran zenbat berri / Cuántas novedades en portada
+        type: number
+        default: 5
+      - name: postak
+        label: Posta elektronikoak / Correos electrónicos
+        type: object
+        list: true
+        fields:
+          - { name: izena_eu, label: Izena (eu), type: string }
+          - { name: izena_es, label: Nombre (es), type: string }
+          - { name: helbidea, label: Helbidea / Dirección, type: string }
+      - name: abisua
+        label: Abisu-banda goian / Aviso en la franja superior
+        type: object
+        fields:
+          - { name: aktibo, label: Erakutsi / Mostrar, type: boolean }
+          - { name: testua_eu, label: Testua (eu), type: string }
+          - { name: testua_es, label: Texto (es), type: string }
+          - { name: esteka, label: Esteka / Enlace, type: string }
+      - name: azala
+        label: Hasierako azala / Portada
+        type: object
+        fields:
+          - name: etiketak
+            label: Etiketak / Etiquetas
+            type: object
+            list: true
+            fields:
+              - { name: testua_eu, label: Testua (eu), type: string }
+              - { name: testua_es, label: Texto (es), type: string }
+          - { name: izenburua_eu, label: Izenburua (eu), type: string }
+          - { name: izenburua_es, label: Título (es), type: string }
+          - { name: sarrera_eu, label: Sarrera (eu), type: text }
+          - { name: sarrera_es, label: Introducción (es), type: text }
+          - name: irudia
+            label: Argazkia (hutsik = marrazkia) / Foto (vacío = ilustración)
+            type: image
+            options:
+              media: irudiak
+          - { name: irudi_testua_eu, label: Argazkiaren deskribapena (eu), type: string }
+          - { name: irudi_testua_es, label: Descripción de la foto (es), type: string }
+          - name: botoiak
+            label: Botoiak / Botones
+            type: object
+            list: true
+            fields:
+              - { name: testua_eu, label: Testua (eu), type: string }
+              - { name: testua_es, label: Texto (es), type: string }
+              - { name: esteka_eu, label: Esteka (eu), type: string }
+              - { name: esteka_es, label: Enlace (es), type: string }
+      - name: lasterbideak
+        label: Lasterbideak (4 lauki koloretsuak) / Accesos directos (4 cuadros de color)
+        type: object
+        list: true
+        fields:
+          - { name: izenburua_eu, label: Izenburua (eu), type: string }
+          - { name: izenburua_es, label: Título (es), type: string }
+          - { name: azalpena_eu, label: Azalpena (eu), type: string }
+          - { name: azalpena_es, label: Explicación (es), type: string }
+          - { name: esteka_eu, label: Esteka (eu), type: string }
+          - { name: esteka_es, label: Enlace (es), type: string }
+          - name: ikonoa
+            label: Ikonoa / Icono
+            type: select
+            options:
+              values: [egutegia, matrikula, jantokia, mapa, familia, dokumentua, iragarkia, eskola]
+          - name: kolorea
+            label: Kolorea / Color
+            type: select
+            options:
+              values: [gorria, urdina, laranja, arrosa, morea, berdea]
+      - name: aurkezpena
+        label: Aurkezpena (banda gorria) / Presentación (franja roja)
+        type: object
+        fields:
+          - { name: izenburua_eu, label: Izenburua (eu), type: string }
+          - { name: izenburua_es, label: Título (es), type: string }
+          - { name: testua_eu, label: Testua (eu), type: text }
+          - { name: testua_es, label: Texto (es), type: text }
+      - name: datuak
+        label: Datu nabarmenak / Datos destacados
+        type: object
+        list: true
+        fields:
+          - { name: zenbakia, label: Zenbakia / Cifra, type: string }
+          - { name: testua_eu, label: Testua (eu), type: string }
+          - { name: testua_es, label: Texto (es), type: string }
+
+settings:
+  content:
+    merge: true

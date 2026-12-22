@@ -1,0 +1,111 @@
+izena: Ibaibe Herri Ikastetxea
+motza_eu: Haur eta Lehen Hezkuntza · Barakaldo
+motza_es: Infantil y Primaria · Barakaldo
+deskribapena_eu: Ibaibe Herri Ikastetxea, Barakaldoko Haur eta Lehen Hezkuntzako eskola publikoa (D eredua). Ikas Komunitatea 2007tik.
+deskribapena_es: Ibaibe Herri Ikastetxea, escuela pública de Educación Infantil y Primaria de Barakaldo (modelo D). Comunidad de Aprendizaje desde 2007.
+helbidea: Beurko Muinoa z/g, 48902 Barakaldo (Bizkaia)
+telefonoa: 944 28 79 26
+posta: zuzendaria@ibaibe.eus
+mapa: https://www.google.com/maps/search/?api=1&query=43.299224%2C-2.99817
+facebook: https://www.facebook.com/ibaibe.herriikastetxea
+instagram: https://www.instagram.com/ibaibe_herri_ikastetxea_
+ordutegia_eu: ''
+ordutegia_es: ''
+harreman_sarrera_eu: Idatzi, deitu edo etorri gugana Beurko muinora.
+harreman_sarrera_es: Escríbenos, llámanos o ven a vernos a la colina de Beurko.
+berriak_sarrera_eu: Eskolako albisteak, deialdiak eta ekintzak.
+berriak_sarrera_es: Noticias, convocatorias y actividades de la escuela.
+hasierakoBerriak: 5
+postak:
+  - izena_eu: Zuzendaritza
+    izena_es: Dirección
+    helbidea: zuzendaria@ibaibe.eus
+  - izena_eu: Idazkaritza (matrikula eta informazioa)
+    izena_es: Secretaría (matrícula e información)
+    helbidea: idazkaria@ibaibe.eus
+  - izena_eu: Jantokia
+    izena_es: Comedor
+    helbidea: jantokia@ibaibe.eus
+  - izena_eu: Guraso elkartea (Mendixka)
+    izena_es: AMPA (Mendixka)
+    helbidea: mendixka@ibaibe.eus
+abisua:
+  aktibo: true
+  testua_eu: 'Aurrematrikula 2027-28: eman izena hemen'
+  testua_es: 'Prematrícula 2027-28: apúntate aquí'
+  esteka: https://labur.eus/IBAIBE2027
+azala:
+  etiketak:
+    - testua_eu: Eskola publikoa
+      testua_es: Escuela pública
+    - testua_eu: D eredua
+      testua_es: Modelo D
+    - testua_eu: Ikas Komunitatea
+      testua_es: Comunidad de Aprendizaje
+  izenburua_eu: Ongi etorri Ibaibera
+  izenburua_es: Te damos la bienvenida a Ibaibe
+  sarrera_eu: 'Haur eta Lehen Hezkuntzako eskola publikoa Barakaldon, Beurko muinoan. Euskara dugu ardatz, eta 2007tik Ikas Komunitatea gara: familiak, ikasleak, irakasleak eta boluntarioak elkarrekin ikasten.'
+  sarrera_es: Escuela pública de Educación Infantil y Primaria en Barakaldo, en la colina de Beurko. El euskera es nuestro eje y desde 2007 somos Comunidad de Aprendizaje, donde familias, alumnado, profesorado y voluntariado aprenden juntos.
+  irudia: ''
+  irudi_testua_eu: ''
+  irudi_testua_es: ''
+  botoiak:
+    - testua_eu: Matrikulazioa 2027-28
+      testua_es: Matriculación 2027-28
+      esteka_eu: /familiak/matrikulazioa/
+      esteka_es: /es/familias/matriculacion/
+    - testua_eu: Ate irekiak
+      testua_es: Puertas abiertas
+      esteka_eu: /berriak/2026-12-ate-irekiak/
+      esteka_es: /es/novedades/2026-12-ate-irekiak/
+lasterbideak:
+  - izenburua_eu: Ordutegiak eta egutegia
+    izenburua_es: Horarios y calendario
+    azalpena_eu: 2026-27 egutegia eta mailaz mailako ordutegiak
+    azalpena_es: Calendario 2026-27 y horarios por curso
+    esteka_eu: /familiak/ordutegiak-eta-egutegia/
+    esteka_es: /es/familias/horarios-y-calendario/
+    ikonoa: egutegia
+    kolorea: urdina
+  - izenburua_eu: Matrikulazioa
+    izenburua_es: Matriculación
+    azalpena_eu: Aurrematrikula 2027-28 eta onarpena
+    azalpena_es: Prematrícula 2027-28 y admisión
+    esteka_eu: /familiak/matrikulazioa/
+    esteka_es: /es/familias/matriculacion/
+    ikonoa: matrikula
+    kolorea: gorria
+  - izenburua_eu: Jantokia eta zerbitzuak
+    izenburua_es: Comedor y servicios
+    azalpena_eu: Jantokia, goiztiarrak eta eskolaz kanpoko ekintzak
+    azalpena_es: Comedor, madrugadores y actividades extraescolares
+    esteka_eu: /familiak/
+    esteka_es: /es/familias/
+    ikonoa: jantokia
+    kolorea: laranja
+  - izenburua_eu: Harremanetarako
+    izenburua_es: Contacto
+    azalpena_eu: Helbidea, telefonoa eta posta elektronikoak
+    azalpena_es: Dirección, teléfono y correos electrónicos
+    esteka_eu: /harremanetarako/
+    esteka_es: /es/contacto/
+    ikonoa: mapa
+    kolorea: arrosa
+aurkezpena:
+  izenburua_eu: Euskara ardatz duen ikas komunitatea
+  izenburua_es: Una comunidad de aprendizaje con el euskera como eje
+  testua_eu: Ibaibe D ereduko eskola publikoa da, eta irakasle, jantokiko begirale eta eskolaz kanpoko monitore guztiak euskaldunak dira. Talde elkarreragileetan eta solasaldi dialogikoetan familiek, ikasle ohiek eta boluntarioek parte hartzen dute.
+  testua_es: Ibaibe es una escuela pública de modelo D, y todo el profesorado, los monitores de comedor y los de extraescolares son euskaldunes. En los grupos interactivos y las tertulias dialógicas participan familias, exalumnado y voluntariado.
+datuak:
+  - zenbakia: '1980'
+    testua_eu: Ibaibe sortu zen urtea, Miranda Ikastola izenarekin
+    testua_es: Año en que nació Ibaibe, como Ikastola Miranda
+  - zenbakia: '1985'
+    testua_eu: Beurko muinoko eraikina estreinatu genuen
+    testua_es: Estrenamos el edificio de la colina de Beurko
+  - zenbakia: 2–12
+    testua_eu: urte, Haur eta Lehen Hezkuntza
+    testua_es: años, Educación Infantil y Primaria
+  - zenbakia: '2007'
+    testua_eu: urtetik Ikas Komunitatea gara
+    testua_es: desde ese año somos Comunidad de Aprendizaje

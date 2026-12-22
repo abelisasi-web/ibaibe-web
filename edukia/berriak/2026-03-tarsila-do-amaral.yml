@@ -1,0 +1,17 @@
+data: 2026-03-01
+data_motza: true
+ikonoa: museoa
+izenburua_eu: Tarsila do Amaral
+izenburua_es: Tarsila do Amaral
+laburpena_eu: Bigarren hiruhilekoan Tarsila do Amaral artista brasildarra landu dute gure ikasleek.
+laburpena_es: En el segundo trimestre el alumnado ha trabajado a la artista brasileña Tarsila do Amaral.
+testua_eu: |
+  Bigarren hiruhileko honetan gure ikasleek **Tarsila do Amaral** artista brasildarra landu dute. Tarsilari buruzko informazio gehiago nahi baduzue, egin klik beheko estekan.
+testua_es: |
+  Este segundo trimestre el alumnado ha trabajado sobre la artista brasileña **Tarsila do Amaral**. Si queréis más información sobre Tarsila, pulsad el enlace de abajo.
+estekak:
+  - testua_eu: Tarsila do Amaral
+    testua_es: Tarsila do Amaral
+    esteka_eu: https://drive.google.com/file/d/1r4aKoNj4R2mUfJQND5GCfDYySyOuwPU4/view
+    esteka_es: https://drive.google.com/file/d/1r4aKoNj4R2mUfJQND5GCfDYySyOuwPU4/view
+    ikonoa: dokumentua

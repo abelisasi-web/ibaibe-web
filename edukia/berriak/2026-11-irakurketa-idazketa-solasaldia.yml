@@ -1,0 +1,47 @@
+data: 2026-11-01
+data_motza: true
+ikonoa: solasaldia
+izenburua_eu: Irakurketa-idazketa solasaldia
+izenburua_es: Tertulia de lectoescritura
+laburpena_eu: HHko 4 eta 5 urteko eta LHko 1. zikloko familientzako solasaldia. Azaroaren 26an (euskaraz) eta abenduaren 10ean (gaztelaniaz).
+laburpena_es: Tertulia para familias de 4 y 5 años de Infantil y del 1er ciclo de Primaria. 26 de noviembre (en euskera) y 10 de diciembre (en castellano).
+testua_eu: |
+  HHko 4 eta 5 urteko geletako eta Lehen Hezkuntzako 1. zikloko familiengana zuzentzen gara, irakurketa-idazketa prozesuaren inguruko solasaldi batera gonbidatzeko.
+
+  Saio honetan gai hauek jorratuko ditugu:
+
+  - Aurreirakurketatik irakurketara.
+  - Etxetik nola lagundu haurrei, modu natural eta motibagarrian.
+  - Ohiko zalantzen eta kezken inguruko solasaldia.
+
+  **Eguna:** azaroaren 26a (euskaraz) eta abenduaren 10a (gaztelaniaz)
+  **Ordua:** 15:00
+
+  Eman izena galdetegi honen bidez. Plaza mugatuak! Zuen parte-hartzea oso garrantzitsua da.
+
+  Eskerrik asko zuen interesagatik eta inplikazioagatik.
+testua_es: |
+  Nos dirigimos a las familias de 4 y 5 años de Educación Infantil y del primer ciclo de Educación Primaria para invitaros a una tertulia sobre el proceso de aprendizaje de la lectura y la escritura.
+
+  Durante la sesión abordaremos los siguientes temas:
+
+  - De la prelectura a la lectura.
+  - Acompañar desde casa de forma natural y motivadora.
+  - Espacio para compartir dudas e inquietudes habituales.
+
+  **Fecha:** 26 de noviembre (en euskera) y 10 de diciembre (en castellano)
+  **Hora:** 15:00
+
+  Inscríbete a través del formulario. ¡Las plazas son limitadas! Vuestra participación es muy importante.
+
+  Eskerrik asko por vuestro interés e implicación.
+estekak:
+  - testua_eu: Izena eman
+    testua_es: Inscribirse
+    esteka_eu: https://forms.gle/E84eFPdxm5b9Cp2d9
+    esteka_es: https://forms.gle/E84eFPdxm5b9Cp2d9
+    ikonoa: matrikula
+  - testua_eu: labur.eus/IRAKURLEAKIBAIBE
+    testua_es: labur.eus/IRAKURLEAKIBAIBE
+    esteka_eu: https://labur.eus/IRAKURLEAKIBAIBE
+    esteka_es: https://labur.eus/IRAKURLEAKIBAIBE
