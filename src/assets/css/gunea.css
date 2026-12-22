@@ -51,7 +51,10 @@ p{margin:0 0 1em}
 .goiburua{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .goiburua .zab{display:flex;align-items:center;gap:18px;min-height:76px}
 .marka{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);margin-inline-end:auto}
-.marka img{width:auto;height:56px}
+.marka .margot{position:relative;flex:none;width:62px;align-self:stretch}
+.marka .margot img{position:absolute;left:0;top:8px;width:auto;height:90px;filter:drop-shadow(0 3px 4px rgb(31 26 38 / .18));transform-origin:50% 85%;transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.marka:hover .margot img,.marka:focus-visible .margot img{transform:rotate(-8deg) translateY(-3px)}
+@media (prefers-reduced-motion:reduce){.marka .margot img{transition:none}}
 .marka b{font-family:var(--tit);font-weight:700;font-size:21px;line-height:1;color:var(--gorria);display:block}
 .marka small{display:block;font-size:13px;color:var(--mute);font-weight:700;margin-top:3px}
 .nab{display:flex;align-items:center;gap:2px}
@@ -77,7 +80,7 @@ p{margin:0 0 1em}
   .azpi{position:static;box-shadow:none;border:0;padding:0 0 6px 14px;min-width:0}
   .hizk{align-self:flex-start;margin:10px 0 0}
 }
-@media (max-width:520px){.marka small{display:none}.marka img{height:48px}.marka b{font-size:18px}}
+@media (max-width:520px){.marka small{display:none}.marka .margot{width:50px}.marka .margot img{top:9px;height:72px}.marka b{font-size:18px}}
 
 /* ABISUA */
 .abisua{background:var(--laranja);color:#2a1606;font-weight:800}
