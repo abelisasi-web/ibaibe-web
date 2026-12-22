@@ -8,15 +8,15 @@
 
 :root{
   color-scheme:light dark;
-  --bg:light-dark(#ffffff,#16131b);
-  --bg2:light-dark(#fff6ea,#211b26);
-  --ink:light-dark(#1f1a26,#f5efe7);
-  --mute:light-dark(#5d5566,#c2b8c9);
-  --line:light-dark(#eadfd3,#3a3142);
+  --bg:light-dark(#ffffff,#0f2f3a);
+  --bg2:light-dark(#fff6ea,#16404d);
+  --ink:light-dark(#1f1a26,#f0f6f7);
+  --mute:light-dark(#5d5566,#b9d0d6);
+  --line:light-dark(#eadfd3,#245769);
   --gorria:#c8312a; --gorria-ilun:#a12620;
   --urdina:light-dark(#137a94,#2a9cb8); --urdin-ilun:#0d5a6d;
   --laranja:#f29a1e; --arrosa:#d93f76; --berdea:#6fa83a; --morea:#5b3a8e;
-  --oin:light-dark(#2a1f3d,#0e0b12);
+  --oin:light-dark(#2a1f3d,#0a222b);
   --r:18px;
   --zab:1240px;
   --tit:"Oswald","Arial Narrow",Impact,sans-serif;
@@ -279,9 +279,9 @@ p{margin:0 0 1em}
 
 /* Bideo-erreproduzitzailea */
 .erreproduzitzailea{width:min(1100px,94vw);max-width:none;max-height:none;padding:0;border:0;background:transparent;color:#fff;overflow:visible}
-.erreproduzitzailea::backdrop{background:rgb(16 12 24 / .6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.erreproduzitzailea::backdrop{background:rgb(8 38 48 / .55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 html.erre-irekita{overflow:hidden}
-.erre-kutxa{background:#14101c;border-radius:20px;overflow:hidden;box-shadow:0 30px 80px rgb(0 0 0 / .5)}
+.erre-kutxa{background:#0a222b;border-radius:20px;overflow:hidden;box-shadow:0 30px 80px rgb(0 0 0 / .5)}
 .erre-goia{display:flex;align-items:center;gap:8px;padding:10px 10px 10px 20px}
 .erre-goia h2{margin:0 auto 0 0;font-size:clamp(18px,2.2vw,24px);color:#fff}
 .erre-bot{width:44px;height:44px;border-radius:12px;border:0;background:rgb(255 255 255 / .1);color:#fff;cursor:pointer;display:grid;place-items:center}
