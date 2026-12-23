@@ -3,7 +3,70 @@ ordena: 3
 ikonoa: hizkuntza
 izenburua_eu: "Euskararen eguna"
 izenburua_es: "Día del euskera"
-esteka_eu: https://sites.google.com/ibaibe.eus/ibaibe-eus/mediateka/mediateka-2021-22/euskeraren-eguna-21-22
-esteka_es: https://sites.google.com/ibaibe.eus/ibaibeeus/mediateka/mediateka-2021-22/euskeraren-eguna-21-22
 bideoa: false
 azala: ''
+argazkiak:
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/001.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/002.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/003.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/004.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/005.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/006.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/007.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/008.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/009.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/010.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/011.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/012.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/013.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/014.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/015.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/016.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/017.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/018.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/019.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/020.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/021.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/022.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/023.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/024.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/025.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/026.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/027.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/028.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/029.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/030.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/031.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/032.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/033.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/034.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/035.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/036.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/037.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/038.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/039.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/040.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/041.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/042.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/043.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/044.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/045.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/046.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/047.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/048.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/049.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/050.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/051.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/052.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/053.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/054.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/055.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/056.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/057.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/058.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/059.webp
+  - /assets/uploads/mediateka/2021-euskararen-eguna-2021/060.webp
+bideoak:
+  - izenburua_eu: Bideoa 1
+    izenburua_es: Vídeo 1
+    esteka: https://drive.google.com/file/d/1fGT7rs42paWAX3eApCKqmp0CMwNvCd_0/view

@@ -3,7 +3,9 @@ ordena: 3
 ikonoa: bertsoa
 izenburua_eu: "Agate Deuna"
 izenburua_es: "Santa Águeda"
-esteka_eu: https://sites.google.com/ibaibe.eus/ibaibe-eus/mediateka/mediateka-2022-23/agate-deuna
-esteka_es: https://sites.google.com/ibaibe.eus/ibaibeeus/mediateka/mediateka-2022-23/santa-agueda
 bideoa: true
 azala: ''
+bideoak:
+  - izenburua_eu: Bideoa 1
+    izenburua_es: Vídeo 1
+    esteka: https://www.youtube.com/watch?v=hXbz-6VbA-k
