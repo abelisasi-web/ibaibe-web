@@ -161,6 +161,38 @@ content:
         label: Ordena / Orden
         type: number
         default: 50
+      - name: margot
+        label: Margot (alboko irudia) / Margot (ilustración lateral)
+        description: Margot zer egiten agertzen den orri honetan. Hutsik = Margot gabe. / Qué hace Margot en esta página. Vacío = sin Margot.
+        type: select
+        options:
+          values:
+            - { value: arbela, label: "Margot arbelean kontu bat idazten / Margot escribiendo una operación en la pizarra" }
+            - { value: diaboloa, label: "Margot diaboloarekin jolasten / Margot jugando con el diábolo" }
+            - { value: liburua, label: "Margot liburu bat irakurtzen / Margot leyendo un libro" }
+            - { value: agurka, label: "Margot kaixo esaten / Margot saludando" }
+            - { value: soka, label: "Margot sokasaltoan / Margot saltando a la comba" }
+            - { value: botoa, label: "Margot botoa ematen / Margot votando" }
+            - { value: puxikak, label: "Margot puxikekin / Margot con globos" }
+            - { value: erlojua, label: "Margot iratzargailuarekin / Margot con el despertador" }
+            - { value: motxila, label: "Margot motxilarekin eskolara / Margot va al cole con su mochila" }
+            - { value: jaten, label: "Margot jangelan jaten / Margot comiendo en el comedor" }
+            - { value: gosaria, label: "Margot goizean goiz gosaltzen / Margot desayunando temprano" }
+            - { value: baratza, label: "Margot baratzean ureztatzen / Margot regando la huerta" }
+            - { value: bertsoa, label: "Margot bertsotan / Margot cantando bertsos" }
+            - { value: kaixo, label: "Margot euskaraz hizketan / Margot hablando en euskera" }
+            - { value: egunkaria, label: "Margot Ibaiberriak irakurtzen / Margot leyendo Ibaiberriak" }
+            - { value: ziba, label: "Margot zibarekin jolasten / Margot jugando con la peonza" }
+            - { value: eskua, label: "Margot eskua altxatzen / Margot levantando la mano" }
+            - { value: bihotza, label: "Margot bihotz handi batekin / Margot con un gran corazón" }
+            - { value: solasean, label: "Margot liburu bati buruz hizketan / Margot charlando sobre un libro" }
+            - { value: puzzlea, label: "Margot puzzle bat egiten / Margot montando un puzle" }
+            - { value: ordenagailua, label: "Margot ordenagailuan / Margot con el ordenador" }
+            - { value: tableta, label: "Margot tabletarekin / Margot con la tableta" }
+            - { value: margoka, label: "Margot margotzen / Margot pintando" }
+            - { value: robota, label: "Margot robot txiki batekin / Margot con un pequeño robot" }
+            - { value: irratia, label: "Margot irratian / Margot en la radio" }
+            - { value: kanikak, label: "Margot kanikekin jolasten / Margot jugando a las canicas" }
       - name: izenburua_eu
         label: Izenburua (euskaraz)
         type: string

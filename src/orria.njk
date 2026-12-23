@@ -55,6 +55,7 @@ eleventyComputed:
           {% endfor %}
         </ul>
       </nav>
+      {% if o.margot %}<div class="margot-txokoa">{% include "margot/" + o.margot + ".njk" ignore missing %}</div>{% endif %}
     </aside>
   </div>
 </div>

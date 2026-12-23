@@ -193,6 +193,9 @@ p{margin:0 0 1em}
 .taula{overflow-x:auto}
 .alboa{display:flex;flex-direction:column;gap:18px;position:sticky;top:96px}
 @media (max-width:900px){.alboa{position:static}}
+.margot-txokoa{width:100%;max-width:280px;margin-inline:auto}
+.margot-txokoa svg{display:block;width:100%;height:auto;overflow:visible}
+@media (max-width:900px){.margot-txokoa{max-width:240px}}
 .kutxa{background:var(--bg2);border-radius:var(--r);padding:20px}
 .kutxa h2{font-size:20px;margin:0 0 10px;color:var(--ink)}
 .kutxa ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}

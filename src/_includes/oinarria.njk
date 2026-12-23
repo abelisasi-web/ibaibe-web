@@ -88,6 +88,15 @@
   document.addEventListener("click", e => { if (!e.target.closest(".nab details")) xs.forEach(d => d.open = false); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") { xs.forEach(d => d.open = false); nab.classList.remove("ireki"); bot.setAttribute("aria-expanded", false); } });
 }
+{
+  // Albokoa luzeegia bada, behealdea ikusgai gera dadin / si la columna lateral es más alta que la pantalla, que se vea su parte inferior
+  const al = document.querySelector(".alboa");
+  if (al) { const f = () => { al.style.top = Math.min(96, innerHeight - al.offsetHeight - 16) + "px"; }; f(); addEventListener("resize", f); }
+  // Margot: mugimendu gutxiago eskatzen bada, geldirik / quieta si se pide menos movimiento
+  const es = document.querySelectorAll(".margot-eszena"), mq = matchMedia("(prefers-reduced-motion: reduce)");
+  const g = () => es.forEach(s => { if (mq.matches) { s.pauseAnimations(); s.setCurrentTime(0); } else s.unpauseAnimations(); });
+  if (es.length) { g(); mq.addEventListener("change", g); }
+}
 </script>
 </body>
 </html>
