@@ -34,9 +34,7 @@ eleventyComputed:
       </ul>
       {% endif %}
       {% set zerrenda = o.bideoak %}{% include "bideoak.njk" %}
-      {% if o.galeria and o.galeria.length %}
-      <div class="galeria">{% for g in o.galeria %}<img src="{{ g | u }}" alt="" loading="lazy">{% endfor %}</div>
-      {% endif %}
+      {% set argazkiak = o.galeria %}{% set galeriaIzena = o | t('izenburua', lang) %}{% include "galeria.njk" %}
       {% if o.semeak.length %}
       <div class="semeak">
         <h2>{{ T.atalHonetan }}</h2>
@@ -47,6 +45,7 @@ eleventyComputed:
       {% endif %}
     </article>
     <aside class="alboa">
+      {% if o.margot %}<div class="margot-txokoa">{% include "margot/" + o.margot + ".njk" ignore missing %}</div>{% endif %}
       <nav class="kutxa" aria-label="{{ A | t('izenburua', lang) }}">
         <h2>{{ A | t('izenburua', lang) }}</h2>
         <ul>
@@ -55,7 +54,6 @@ eleventyComputed:
           {% endfor %}
         </ul>
       </nav>
-      {% if o.margot %}<div class="margot-txokoa">{% include "margot/" + o.margot + ".njk" ignore missing %}</div>{% endif %}
     </aside>
   </div>
 </div>

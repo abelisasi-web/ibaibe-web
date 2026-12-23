@@ -1,0 +1,7 @@
+{%- if argazkiak and argazkiak.length %}
+<div class="galeria" data-galeria="{{ galeriaIzena }}">
+  {%- for g in argazkiak %}
+  <a href="{{ g | u }}" aria-label="{{ ('Argazkia handitu' if lang == 'eu' else 'Ampliar la foto') }} {{ loop.index }}"><img src="{{ g | txiki | u }}" alt="" loading="lazy" decoding="async"></a>
+  {%- endfor %}
+</div>
+{%- endif %}

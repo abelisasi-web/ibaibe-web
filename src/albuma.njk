@@ -1,0 +1,29 @@
+---
+pagination:
+  data: edukia.albumEdizioak
+  size: 1
+  alias: ed
+permalink: "{{ ed.m.url[ed.lang] }}"
+layout: oinarria.njk
+eleventyComputed:
+  lang: "{{ ed.lang }}"
+  title: "{{ ed.m | t('izenburua', ed.lang) }} · Mediateka"
+  altUrl: "{{ ed.m.url[edukia.besteHizk[ed.lang]] }}"
+  atala: mediateka
+---
+{% from "ik.njk" import ik with context %}
+{%- set T = i18n[lang] -%}
+{%- set m = ed.m -%}
+{%- set ogia = [{ "izena": T.hasiera, "url": ('/' if lang == 'eu' else '/es/') }, { "izena": "Mediateka", "url": ('/mediateka/' if lang == 'eu' else '/es/mediateka/') }] -%}
+{%- set buruTit = m | t('izenburua', lang) -%}
+{%- set nArg = (m.argazkiak.length if m.argazkiak else 0) -%}
+{%- set nBid = (m.bideoak.length if m.bideoak else 0) -%}
+{%- set buruSarrera = m.ikasturtea + " " + T.ikasturtea + (" · " + nArg + (" argazki" if lang == "eu" else (" foto" if nArg == 1 else " fotos")) if nArg else "") + (" · " + nBid + (" bideo" if lang == "eu" else (" vídeo" if nBid == 1 else " vídeos")) if nBid else "") -%}
+{%- set buruIkonoa = "argazkia" -%}
+{% include "orri-burua.njk" %}
+<div class="zab band albuma-orria">
+  {% if m | t('testua', lang) %}<div class="testua">{{ (m | t('testua', lang)) | md | safe }}</div>{% endif %}
+  {% set argazkiak = m.argazkiak %}{% set galeriaIzena = buruTit %}{% include "galeria.njk" %}
+  {% set zerrenda = m.bideoak %}{% include "bideoak.njk" %}
+  <p class="itzuli"><a href="{{ ('/mediateka/' if lang == 'eu' else '/es/mediateka/') | u }}">← Mediateka</a></p>
+</div>

@@ -73,7 +73,11 @@ export default function () {
   // MEDIATEKA
   const albumak = irakurri("mediateka")
     .filter((m) => !m.ezkutuan)
-    .sort((x, y) => String(y.ikasturtea).localeCompare(String(x.ikasturtea)) || (x.ordena ?? 99) - (y.ordena ?? 99));
+    .sort((x, y) => String(y.ikasturtea).localeCompare(String(x.ikasturtea)) || (x.ordena ?? 99) - (y.ordena ?? 99))
+    .map((m) => {
+      const barnekoa = (m.argazkiak && m.argazkiak.length) || (m.bideoak && m.bideoak.length);
+      return { ...m, barnekoa: !!barnekoa, url: { eu: `/mediateka/${m.id}/`, es: `/es/mediateka/${m.id}/` } };
+    });
   const ikasturteak = [...new Set(albumak.map((m) => m.ikasturtea))].map((k) => ({
     ikasturtea: k,
     albumak: albumak.filter((m) => m.ikasturtea === k)
@@ -95,6 +99,7 @@ export default function () {
     besteHizk,
     orriEdizioak: orriak.flatMap((o) => langs.map((lang) => ({ lang, o }))),
     berriEdizioak: berriak.flatMap((b) => langs.map((lang) => ({ lang, b }))),
+    albumEdizioak: albumak.filter((m) => m.barnekoa).flatMap((m) => langs.map((lang) => ({ lang, m }))),
     atalaEdizioak: atalak.flatMap((a) => langs.map((lang) => ({ lang, a })))
   };
 }

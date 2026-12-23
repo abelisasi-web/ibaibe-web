@@ -76,6 +76,23 @@
   </div>
   <div class="oin-behea"><div class="zab"><span>© {{ T.egilea }}</span><span>{{ T.pribatutasuna }}</span></div></div>
 </footer>
+<dialog class="ikuslea" id="ikuslea" aria-label="{{ 'Ikuslea' if lang == 'eu' else 'Visor' }}">
+  <div class="ik-kutxa">
+    <div class="ik-goia">
+      <p class="ik-izena"></p><span class="ik-kontagailua"></span>
+      <a class="ik-bot ik-deskarga" target="_blank" rel="noopener" hidden aria-label="{{ 'Jatorrizkoa ireki' if lang == 'eu' else 'Abrir el original' }}" title="{{ 'Jatorrizkoa ireki' if lang == 'eu' else 'Abrir el original' }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+      <button type="button" class="ik-bot" data-ekintza="pantaila" aria-label="{{ 'Pantaila osoa' if lang == 'eu' else 'Pantalla completa' }}" title="{{ 'Pantaila osoa' if lang == 'eu' else 'Pantalla completa' }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      <button type="button" class="ik-bot" data-ekintza="itxi" aria-label="{{ 'Itxi' if lang == 'eu' else 'Cerrar' }}" title="{{ 'Itxi' if lang == 'eu' else 'Cerrar' }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="ik-eszena">
+      <button type="button" class="ik-gezia ik-aurrekoa" aria-label="{{ 'Aurrekoa' if lang == 'eu' else 'Anterior' }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="ik-pantaila"></div>
+      <button type="button" class="ik-gezia ik-hurrengoa" aria-label="{{ 'Hurrengoa' if lang == 'eu' else 'Siguiente' }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="ik-tira"></div>
+  </div>
+</dialog>
+<script src="{{ '/assets/js/ikuslea.js' | u }}" defer></script>
 <script>
 {
   const bot = document.getElementById("menu-bot"), nab = document.getElementById("nab");

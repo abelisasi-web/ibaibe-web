@@ -29,11 +29,11 @@ eleventyComputed:
       {{ (b | t('testua', lang)) | md | safe }}
       {% if b.estekak and b.estekak.length %}
       <ul class="dokak">
-        {% for d in b.estekak %}<li><a href="{{ (d | t('esteka', lang)) | u }}" target="_blank" rel="noopener">{{ ik(d.ikonoa or "kanpoa") }}<span>{{ d | t('testua', lang) }}</span>{{ ik("gezia") }}</a></li>{% endfor %}
+        {% for d in b.estekak %}{% set e = d | t('esteka', lang) %}<li><a href="{{ e | u }}"{% if e.startsWith('http') %} target="_blank" rel="noopener"{% endif %}>{{ ik(d.ikonoa or "kanpoa") }}<span>{{ d | t('testua', lang) }}</span>{{ ik("gezia") }}</a></li>{% endfor %}
       </ul>
       {% endif %}
       {% set zerrenda = b.bideoak %}{% include "bideoak.njk" %}
-      {% if b.galeria and b.galeria.length %}<div class="galeria">{% for g in b.galeria %}<img src="{{ g | u }}" alt="" loading="lazy">{% endfor %}</div>{% endif %}
+      {% set argazkiak = b.galeria %}{% set galeriaIzena = b | t('izenburua', lang) %}{% include "galeria.njk" %}
       <p><a class="botoia lerroa" href="{{ zerrendaUrl | u }}">← {{ T.berriGuztiak }}</a></p>
     </article>
     <aside class="alboa">

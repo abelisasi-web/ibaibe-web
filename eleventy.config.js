@@ -3,6 +3,7 @@
 // Kodea "src/" karpetan dago.
 
 import path from "node:path";
+import fs from "node:fs";
 import markdownIt from "markdown-it";
 
 const PREVIEW = process.env.PREVIEW === "1";
@@ -32,6 +33,14 @@ function lotura(target, fromUrl) {
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addWatchTarget("edukia/");
+
+  // Argazki baten miniatura (/assets/txikiak/...) baldin badago / miniatura de una foto si existe
+  eleventyConfig.addFilter("txiki", (src) => {
+    const s = String(src || "");
+    if (!s.startsWith("/assets/uploads/")) return s;
+    const t = s.replace("/assets/uploads/", "/assets/txikiak/");
+    return fs.existsSync(path.join("src", t)) ? t : s;
+  });
 
   eleventyConfig.addFilter("u", function (target) {
     return lotura(target, this.page && this.page.url);

@@ -16,6 +16,6 @@ testua_es: |
 estekak:
   - testua_eu: Argazkiak eta bideoak
     testua_es: Fotos y vídeos
-    esteka_eu: https://sites.google.com/ibaibe.eus/ibaibe-eus/mediateka/mediateka-2026-2027/gau-beltza-2026
-    esteka_es: https://sites.google.com/ibaibe.eus/ibaibeeus/mediateka/mediateka-2026-27/gau-beltza-2026
+    esteka_eu: /mediateka/2026-gau-beltza-2026/
+    esteka_es: /es/mediateka/2026-gau-beltza-2026/
     ikonoa: argazkia

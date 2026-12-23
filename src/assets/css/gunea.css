@@ -209,7 +209,11 @@ p{margin:0 0 1em}
 .dokak .ik{font-size:22px;color:var(--gorria)}
 .dokak .ik:last-child{margin-inline-start:auto;color:var(--mute);font-size:18px}
 .galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin:1em 0 1.5em}
-.galeria img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.galeria a{display:block;border-radius:12px;overflow:hidden;background:var(--bg2);cursor:zoom-in}
+.galeria img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block;transition:transform .25s}
+.galeria a:hover img,.galeria a:focus-visible img{transform:scale(1.05)}
+.albuma-orria .galeria{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));margin-top:0}
+.itzuli{margin-top:2em;font-weight:800}.itzuli a{color:var(--urdina)}
 .semeak{margin-top:2.2em}
 .semeak h2{margin-bottom:.7em}
 
@@ -280,17 +284,32 @@ p{margin:0 0 1em}
 .bideoa .izena{position:absolute;left:14px;right:14px;bottom:12px}
 .bideo-markoa{background:#000}
 
-/* Bideo-erreproduzitzailea */
-.erreproduzitzailea{width:min(1100px,94vw);max-width:none;max-height:none;padding:0;border:0;background:transparent;color:#fff;overflow:visible}
-.erreproduzitzailea::backdrop{background:rgb(8 38 48 / .55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-html.erre-irekita{overflow:hidden}
-.erre-kutxa{background:#0a222b;border-radius:20px;overflow:hidden;box-shadow:0 30px 80px rgb(0 0 0 / .5)}
-.erre-goia{display:flex;align-items:center;gap:8px;padding:10px 10px 10px 20px}
-.erre-goia h2{margin:0 auto 0 0;font-size:clamp(18px,2.2vw,24px);color:#fff}
-.erre-bot{width:44px;height:44px;border-radius:12px;border:0;background:rgb(255 255 255 / .1);color:#fff;cursor:pointer;display:grid;place-items:center}
-.erre-bot:hover{background:rgb(255 255 255 / .22)}
-.erre-bot svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.erre-pantaila{aspect-ratio:16/9;max-height:calc(100vh - 120px);margin-inline:auto;background:#000}
-.erre-pantaila iframe{width:100%;height:100%;border:0;display:block}
-.erre-pantaila:fullscreen{max-height:none;aspect-ratio:auto;width:100vw;height:100vh}
-@media (max-width:600px){.erreproduzitzailea{width:100vw}.erre-kutxa{border-radius:14px}}
+/* Ikuslea: argazkiak, bideoak, dokumentuak / visor */
+.ikuslea{width:min(1180px,96vw);height:min(94vh,960px);max-width:none;max-height:none;padding:0;border:0;background:transparent;color:#fff;overflow:visible}
+.ikuslea::backdrop{background:rgb(8 38 48 / .55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+html.ik-irekita{overflow:hidden}
+.ik-kutxa{height:100%;display:flex;flex-direction:column;background:#0a222b;border-radius:20px;overflow:hidden;box-shadow:0 30px 80px rgb(0 0 0 / .5)}
+.ik-kutxa:fullscreen{border-radius:0}
+.ik-goia{display:flex;align-items:center;gap:8px;padding:10px 10px 10px 20px;flex:none}
+.ik-izena{margin:0;font-family:var(--tit);font-weight:600;font-size:clamp(17px,2vw,22px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ik-kontagailua{margin-right:auto;font-size:14px;font-weight:700;color:#b9d0d6;white-space:nowrap}
+.ik-bot{width:44px;height:44px;flex:none;border-radius:12px;border:0;background:rgb(255 255 255 / .1);color:#fff;cursor:pointer;display:grid;place-items:center}
+.ik-bot:hover{background:rgb(255 255 255 / .22)}
+.ik-bot svg,.ik-gezia svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.ik-eszena{position:relative;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;background:#06181f}
+.ik-pantaila{width:100%;height:100%;display:flex;align-items:center;justify-content:center;touch-action:pan-y}
+.ik-pantaila img{max-width:100%;max-height:100%;object-fit:contain;display:block;user-select:none}
+.ik-pantaila iframe{width:100%;height:100%;border:0;display:block;background:#000}
+.ik-pantaila[data-mota=iframe]{padding:0}
+.ik-gezia{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:52px;height:52px;border-radius:50%;border:0;background:rgb(10 34 43 / .72);color:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 18px rgb(0 0 0 / .3)}
+.ik-gezia:hover{background:var(--gorria)}
+.ik-aurrekoa{left:12px}.ik-hurrengoa{right:12px}
+.ik-pantaila[data-mota=iframe] ~ .ik-gezia,.ik-eszena:has([data-mota=iframe]) .ik-gezia{top:auto;bottom:14px;transform:none}
+.ik-tira{flex:none;display:flex;gap:8px;padding:10px 12px;overflow-x:auto;scrollbar-width:thin}
+.ik-txiki{flex:none;width:76px;height:56px;padding:0;border-radius:8px;border:2px solid transparent;background:rgb(255 255 255 / .08);color:#fff;cursor:pointer;overflow:hidden;opacity:.6;transition:opacity .15s,border-color .15s}
+.ik-txiki:hover{opacity:1}
+.ik-txiki[aria-current=true]{opacity:1;border-color:var(--laranja)}
+.ik-txiki img{width:100%;height:100%;object-fit:cover;display:block}
+.ik-txiki span{display:grid;place-items:center;height:100%;font-size:18px;line-height:1}.ik-txiki small{display:block;font-size:11px;font-weight:700}
+[hidden]{display:none!important}
+@media (max-width:600px){.ikuslea{width:100vw;height:100dvh}.ik-kutxa{border-radius:0}.ik-gezia{width:44px;height:44px}.ik-txiki{width:60px;height:46px}}

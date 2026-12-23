@@ -24,10 +24,11 @@ eleventyComputed:
     <h2 id="ik-{{ loop.index }}">{{ k.ikasturtea }} <small>{{ T.ikasturtea }}</small></h2>
     <ul class="albumak">
       {% for m in k.albumak %}
-      {% set esteka = m | t('esteka', lang) %}
+      {% set esteka = m.url[lang] if m.barnekoa else (m | t('esteka', lang)) %}
+      {% set azala = m.azala or ((m.argazkiak[0] | txiki) if m.argazkiak and m.argazkiak.length else "") %}
       <li><a class="albuma" style="background:{{ koloreak[loop.index0 % 6] }}" href="{{ esteka | u }}"{% if esteka.startsWith('http') %} target="_blank" rel="noopener"{% endif %}>
-        <span class="irudia">{% if m.azala %}<img src="{{ m.azala | u }}" alt="" loading="lazy">{% else %}{{ ik(m.ikonoa or "argazkia") }}{% endif %}</span>
-        <span class="izena">{{ m | t('izenburua', lang) }}<small>{{ ik("bideoa" if m.bideoa else "argazkia") }}{{ T.albumaIkusi }}</small></span>
+        <span class="irudia">{% if azala %}<img src="{{ azala | u }}" alt="" loading="lazy">{% else %}{{ ik(m.ikonoa or "argazkia") }}{% endif %}</span>
+        <span class="izena">{{ m | t('izenburua', lang) }}<small>{{ ik("bideoa" if (m.bideoa or (m.bideoak and not m.argazkiak)) else "argazkia") }}{{ T.albumaIkusi }}</small></span>
       </a></li>
       {% endfor %}
     </ul>
