@@ -2,3 +2,8 @@ node_modules/
 _site/
 _preview/
 .DS_Store
+
+# Margot tresnak / herramientas
+tresnak/margot/_proba.html
+tresnak/margot/proba_*.png
+tresnak/margot/__pycache__/
